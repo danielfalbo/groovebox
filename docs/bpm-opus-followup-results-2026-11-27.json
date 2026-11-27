@@ -1,0 +1,34 @@
+{
+  "changed_track_ids": [
+    "dd95cba8-b864-5f47-b22b-22c6e38d0a7e"
+  ],
+  "inserted_tracks": 0,
+  "bpm": 125.007,
+  "source": "external:reccobeats",
+  "duration_ms": null,
+  "all_other_track_fields_and_tables_unchanged": true,
+  "tables_checked": {
+    "albums": 12906,
+    "audio_files": 97,
+    "discogs_tracklist_entries": 1138,
+    "discogs_tracklists": 133,
+    "playlist_tracks": 25771,
+    "playlists": 153,
+    "release_versions": 2735,
+    "search_fts": 20339,
+    "search_fts_config": 1,
+    "search_fts_content": 20339,
+    "search_fts_data": 208,
+    "search_fts_docsize": 20339,
+    "search_fts_idx": 189,
+    "tracks": 19742
+  },
+  "all_557_prior_bpm_tuples_preserved": true,
+  "local_rows_preserved": 48,
+  "manual_numbers_preserved": 64,
+  "manual_nulls_preserved": 0,
+  "prior_foreign_key_violations": 13,
+  "new_foreign_key_violations": 0,
+  "integrity_check": "ok",
+  "stored_bpm_rows": 558
+}

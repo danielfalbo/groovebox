@@ -1,5 +1,15 @@
 # Track tempo and owned-record browsing
 
+2026-11-27 follow-up: [Opus III OP-3 original-recording alias corroborated](BPM-OPUS-FOLLOWUP-2026-11-27.md),
+**125.007 BPM saved**, physical duration still unknown. Current partial coverage:
+**558 BPM rows; 422/1,047 owned vinyl slots**. All prior values preserved.
+
+Earlier 2026-11-27: [Nine zero-BPM DJ pressings researched and updated](BPM-DJ-RESEARCH-2026-11-27.md):
+25 missing reviewed track rows recovered, 36 BPM estimates added; three scoped
+tracks were left without BPM before the Opus follow-up. That baseline was 557
+BPM rows, 421/1,047 owned vinyl slots. Official Discogs verification remains
+incomplete; see the dated reports.
+
 Current tracklist audit: **458 BPM rows; 322/995 owned vinyl entries** after
 recovering 59 missing tracks. [Full collection audit](COLLECTION-TRACKLISTS.md):
 132/132 current releases complete against Discogs; 311 durations remain unknown.
@@ -54,7 +64,8 @@ runtime DB changes or service restart.
 and `bpm_updated_at` record evidence. `ensureColumn` adds each field safely on old
 databases; the schema includes the same columns for new databases. Unknown stays
 NULL. Sources are `manual`, `local:librosa`, `external:acousticbrainz`,
-`external:getsongbpm`, `external:decks`, and `external:recording-copy`.
+`external:getsongbpm`, `external:decks`, `external:reccobeats`, and
+`external:recording-copy`.
 Updates atomically check the source so a manual correction made during analysis
 wins. External results cannot replace local analysis.
 

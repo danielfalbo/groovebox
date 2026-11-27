@@ -1,0 +1,1338 @@
+{
+  "date": "2026-11-27",
+  "attribution": "decks.de finite public product references; ReccoBeats free documented metadata API. Tempo estimates only; no beat-grid verification. All facts attributed to evidence URLs. No audio or previews requested.",
+  "scope_audit": [
+    {
+      "discogs_release_id": 182427,
+      "release_id": "de9c51ca-beb9-4555-a4a4-cfd02800b0a2",
+      "title": "Fine Day",
+      "artist": "Opus III",
+      "catalog_number": "OP-3",
+      "tracks_before": 0,
+      "bpm_before": 0,
+      "manual_nulls": 0
+    },
+    {
+      "discogs_release_id": 36817114,
+      "release_id": "ddea4ef8-601f-43ca-95e6-93396d48bdce",
+      "title": "Intro",
+      "artist": "Alan Braxe & Fred Falke",
+      "catalog_number": "SMGLR924T",
+      "tracks_before": 0,
+      "bpm_before": 0,
+      "manual_nulls": 0
+    },
+    {
+      "discogs_release_id": 27039174,
+      "release_id": "4006c557-a8ee-47ed-9e0d-41319c46a40e",
+      "title": "Good Lies",
+      "artist": "Overmono",
+      "catalog_number": "XL1300LP",
+      "tracks_before": 0,
+      "bpm_before": 0,
+      "manual_nulls": 0
+    },
+    {
+      "discogs_release_id": 2989745,
+      "release_id": "1ee9d26c-08c1-4ea3-8402-d2fd801fe52e",
+      "title": "Moxa Vol.1 | Follow The X",
+      "artist": "Various",
+      "catalog_number": "REB059",
+      "tracks_before": 0,
+      "bpm_before": 0,
+      "manual_nulls": 0
+    },
+    {
+      "discogs_release_id": 24680399,
+      "release_id": "7910593a-0781-4859-8099-a3cc03d0f6e9",
+      "title": "inex013",
+      "artist": "Various",
+      "catalog_number": "inex013",
+      "tracks_before": 0,
+      "bpm_before": 0,
+      "manual_nulls": 0
+    },
+    {
+      "discogs_release_id": 36805180,
+      "release_id": "080b9d3f-ddd0-4447-94c6-64b908dae586",
+      "title": "I Adore You",
+      "artist": "Hugel, Topic, Arash, Daecolm",
+      "catalog_number": "602478884559",
+      "tracks_before": 2,
+      "bpm_before": 0,
+      "manual_nulls": 0
+    },
+    {
+      "discogs_release_id": 37592052,
+      "release_id": "77694575-efdf-4da9-b6cc-1d33987fd140",
+      "title": "For The Rainbow",
+      "artist": "Leon Ware",
+      "catalog_number": "CAT 017",
+      "tracks_before": 4,
+      "bpm_before": 0,
+      "manual_nulls": 0
+    },
+    {
+      "discogs_release_id": 5894499,
+      "release_id": "8937f129-0dc9-420c-b0a6-ccae0977b34e",
+      "title": "Red Runner",
+      "artist": "Wayne Snow",
+      "catalog_number": "TART029",
+      "tracks_before": 4,
+      "bpm_before": 0,
+      "manual_nulls": 0
+    },
+    {
+      "discogs_release_id": 1500473,
+      "release_id": "f7d64245-68ee-498e-a4e1-9c4977a15479",
+      "title": "Safari Parte 1 (Club Adventures In Safari)",
+      "artist": "Jovanotti, Giuliano Sangiorgi",
+      "catalog_number": "ARP 0208",
+      "tracks_before": 4,
+      "bpm_before": 0,
+      "manual_nulls": 0
+    }
+  ],
+  "releases": [
+    {
+      "expected": {
+        "id": "de9c51ca-beb9-4555-a4a4-cfd02800b0a2",
+        "album_id": "8e457e99-d094-4153-92f6-80e688d57753",
+        "discogs_release_id": 182427,
+        "title": "Fine Day",
+        "artist": "Opus III",
+        "label": "Not On Label",
+        "catalog_number": "OP-3",
+        "source": "collection",
+        "has_vinyl": 1
+      },
+      "recover_missing_tracks": true,
+      "tracklist_sources": [
+        "https://www.chartsurfer.de/artist/opus-iii/it-s-a-fine-day-song_fffuc.html",
+        "https://www.popsike.com/OPUS-III-Fine-Day-UK-1track-promo-12-1992-NR-MINT/384684582259.html"
+      ],
+      "tracklist_review": "Owned rv.title Fine Day, catalog OP-3, one-sided 45rpm promo, not canonical album title Fine Day XXIV. Pressing listing uses A Fine Day; auction corroborates one track but says A1. No duration or named mix and no BPM correspondence established. Reviewed listing only, not official Discogs completeness.",
+      "tracks": [
+        {
+          "expected": {
+            "id": "dd95cba8-b864-5f47-b22b-22c6e38d0a7e",
+            "album_id": "8e457e99-d094-4153-92f6-80e688d57753",
+            "release_id": "de9c51ca-beb9-4555-a4a4-cfd02800b0a2",
+            "title": "Fine Day",
+            "artist": "Opus III",
+            "track_number": "A",
+            "duration_ms": null
+          },
+          "bpm": null,
+          "unknown_reason": "Exact OP-3 recording duration/mix not corroborated against any permitted tempo source. Newer Fine Day XXIV and ordinary 1992 single versions cannot be substituted."
+        }
+      ]
+    },
+    {
+      "expected": {
+        "id": "ddea4ef8-601f-43ca-95e6-93396d48bdce",
+        "album_id": "38a7b0e0-3814-4b12-a61f-33f94afed78e",
+        "discogs_release_id": 36817114,
+        "title": "Intro",
+        "artist": "Alan Braxe & Fred Falke",
+        "label": "Vulture Music",
+        "catalog_number": "SMGLR924T",
+        "source": "collection",
+        "has_vinyl": 1
+      },
+      "recover_missing_tracks": true,
+      "tracklist_sources": [
+        "https://smugglersway.dominomart.com/intro-25th-anniversary-12",
+        "https://www.newtone-records.com/en/product/0116732"
+      ],
+      "tracklist_review": "Finite pressing/catalog review; complete listed vinyl positions retained; not freshly verified official Discogs metadata.",
+      "tracks": [
+        {
+          "expected": {
+            "id": "c15a1967-7f02-52b7-bc71-aa828eeedc63",
+            "album_id": "38a7b0e0-3814-4b12-a61f-33f94afed78e",
+            "release_id": "ddea4ef8-601f-43ca-95e6-93396d48bdce",
+            "title": "Intro (Remastered 2023)",
+            "artist": "Alan Braxe & Fred Falke",
+            "track_number": "A1",
+            "duration_ms": null
+          },
+          "bpm": 124.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/alan_braxe_fred_falke-intro/cpy-sp",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Alan Braxe & Fred Falke - Intro (Remastered 2023)",
+          "source_artist": "Alan Braxe & Fred Falke",
+          "source_release_title": "INTRO (25TH ANNIVERSARY)",
+          "catalog_number": "SMGLR924T",
+          "source_slot_index": 1,
+          "source_position": "A",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        },
+        {
+          "expected": {
+            "id": "d37101f0-4176-506a-976f-cbfeb99c1d84",
+            "album_id": "38a7b0e0-3814-4b12-a61f-33f94afed78e",
+            "release_id": "ddea4ef8-601f-43ca-95e6-93396d48bdce",
+            "title": "Intro (Fred Falke Remix)",
+            "artist": "Alan Braxe & Fred Falke",
+            "track_number": "B1",
+            "duration_ms": null
+          },
+          "bpm": 124.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/alan_braxe_fred_falke-intro/cpy-sp",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Intro (Fred Falke Remix)",
+          "source_artist": "Alan Braxe & Fred Falke",
+          "source_release_title": "INTRO (25TH ANNIVERSARY)",
+          "catalog_number": "SMGLR924T",
+          "source_slot_index": 2,
+          "source_position": "B",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        },
+        {
+          "expected": {
+            "id": "583e5a33-6f41-5633-9aac-f6492366d6ae",
+            "album_id": "38a7b0e0-3814-4b12-a61f-33f94afed78e",
+            "release_id": "ddea4ef8-601f-43ca-95e6-93396d48bdce",
+            "title": "Intro (Alan Braxe Remix)",
+            "artist": "Alan Braxe & Fred Falke",
+            "track_number": "B2",
+            "duration_ms": null
+          },
+          "bpm": 123.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/alan_braxe_fred_falke-intro/cpy-sp",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Intro (Alan Braxe Remix)",
+          "source_artist": "Alan Braxe & Fred Falke",
+          "source_release_title": "INTRO (25TH ANNIVERSARY)",
+          "catalog_number": "SMGLR924T",
+          "source_slot_index": 3,
+          "source_position": "",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        }
+      ]
+    },
+    {
+      "expected": {
+        "id": "4006c557-a8ee-47ed-9e0d-41319c46a40e",
+        "album_id": "13b82c68-880a-4619-93f3-ee9a78dd3d9e",
+        "discogs_release_id": 27039174,
+        "title": "Good Lies",
+        "artist": "Overmono",
+        "label": "XL Recordings",
+        "catalog_number": "XL1300LP",
+        "source": "collection",
+        "has_vinyl": 1
+      },
+      "recover_missing_tracks": true,
+      "tracklist_sources": [
+        "https://undergroundsolution.com/overmono-good-lies-xl-recordings-disc27039174n1.html",
+        "https://3345.nl/products/overmono-good-lies",
+        "https://shop.xlrecordings.com/release/362787-overmono-good-lies?lang=en_GB"
+      ],
+      "tracklist_review": "Shop SKU DISC27039174N1 and 3345 explicit Discogs 27039174 identify owned black XL1300LP, twelve positions. Same label album/complete ordered mix list as decks clear LP 05240911. Sugarrushhh on black listing is misspelled Sugarushhh at decks. No separate digital Good Lies (Outro) slot inserted.",
+      "tracks": [
+        {
+          "expected": {
+            "id": "ca650e6b-346a-5997-951c-7f1d33057cbc",
+            "album_id": "13b82c68-880a-4619-93f3-ee9a78dd3d9e",
+            "release_id": "4006c557-a8ee-47ed-9e0d-41319c46a40e",
+            "title": "Feelings Plain",
+            "artist": "Overmono",
+            "track_number": "A1",
+            "duration_ms": null
+          },
+          "bpm": 102.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/overmono-good_lies/ckq-ak",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Feelings Plain",
+          "source_artist": "Overmono",
+          "source_release_title": "GOOD LIES (LTD CLEAR LP)",
+          "catalog_number": "05240911",
+          "source_slot_index": 1,
+          "source_position": "A",
+          "identity_review": "Owned black LP 27039174 XL1300LP corroborated by linked exact shop SKU and release link; decks source is clear LP 05240911. Same XL album and full ordered twelve-slot list; no alternative mixes named. B1 Sugarrushhh/Sugarushhh spelling discrepancy retained explicitly. Color/mastering identity is not audio fingerprint evidence.",
+          "corroboration_urls": [
+            "https://undergroundsolution.com/overmono-good-lies-xl-recordings-disc27039174n1.html",
+            "https://3345.nl/products/overmono-good-lies",
+            "https://shop.xlrecordings.com/release/362787-overmono-good-lies?lang=en_GB"
+          ]
+        },
+        {
+          "expected": {
+            "id": "6370d192-b396-526c-945c-99adf3025a82",
+            "album_id": "13b82c68-880a-4619-93f3-ee9a78dd3d9e",
+            "release_id": "4006c557-a8ee-47ed-9e0d-41319c46a40e",
+            "title": "Arla Fearn",
+            "artist": "Overmono",
+            "track_number": "A2",
+            "duration_ms": null
+          },
+          "bpm": 140.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/overmono-good_lies/ckq-ak",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Arla Fearn",
+          "source_artist": "Overmono",
+          "source_release_title": "GOOD LIES (LTD CLEAR LP)",
+          "catalog_number": "05240911",
+          "source_slot_index": 2,
+          "source_position": "",
+          "identity_review": "Owned black LP 27039174 XL1300LP corroborated by linked exact shop SKU and release link; decks source is clear LP 05240911. Same XL album and full ordered twelve-slot list; no alternative mixes named. B1 Sugarrushhh/Sugarushhh spelling discrepancy retained explicitly. Color/mastering identity is not audio fingerprint evidence.",
+          "corroboration_urls": [
+            "https://undergroundsolution.com/overmono-good-lies-xl-recordings-disc27039174n1.html",
+            "https://3345.nl/products/overmono-good-lies",
+            "https://shop.xlrecordings.com/release/362787-overmono-good-lies?lang=en_GB"
+          ]
+        },
+        {
+          "expected": {
+            "id": "cedcb94d-d50d-5da5-870a-c91b7f779914",
+            "album_id": "13b82c68-880a-4619-93f3-ee9a78dd3d9e",
+            "release_id": "4006c557-a8ee-47ed-9e0d-41319c46a40e",
+            "title": "Good Lies",
+            "artist": "Overmono",
+            "track_number": "A3",
+            "duration_ms": null
+          },
+          "bpm": 126.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/overmono-good_lies/ckq-ak",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Good Lies",
+          "source_artist": "Overmono",
+          "source_release_title": "GOOD LIES (LTD CLEAR LP)",
+          "catalog_number": "05240911",
+          "source_slot_index": 3,
+          "source_position": "",
+          "identity_review": "Owned black LP 27039174 XL1300LP corroborated by linked exact shop SKU and release link; decks source is clear LP 05240911. Same XL album and full ordered twelve-slot list; no alternative mixes named. B1 Sugarrushhh/Sugarushhh spelling discrepancy retained explicitly. Color/mastering identity is not audio fingerprint evidence.",
+          "corroboration_urls": [
+            "https://undergroundsolution.com/overmono-good-lies-xl-recordings-disc27039174n1.html",
+            "https://3345.nl/products/overmono-good-lies",
+            "https://shop.xlrecordings.com/release/362787-overmono-good-lies?lang=en_GB"
+          ]
+        },
+        {
+          "expected": {
+            "id": "f6782bb7-f88d-561b-9b02-ce2e5f5de277",
+            "album_id": "13b82c68-880a-4619-93f3-ee9a78dd3d9e",
+            "release_id": "4006c557-a8ee-47ed-9e0d-41319c46a40e",
+            "title": "Walk Thru Water",
+            "artist": "Overmono",
+            "track_number": "A4",
+            "duration_ms": null
+          },
+          "bpm": 134.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/overmono-good_lies/ckq-ak",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Walk Thru Water",
+          "source_artist": "Overmono",
+          "source_release_title": "GOOD LIES (LTD CLEAR LP)",
+          "catalog_number": "05240911",
+          "source_slot_index": 4,
+          "source_position": "",
+          "identity_review": "Owned black LP 27039174 XL1300LP corroborated by linked exact shop SKU and release link; decks source is clear LP 05240911. Same XL album and full ordered twelve-slot list; no alternative mixes named. B1 Sugarrushhh/Sugarushhh spelling discrepancy retained explicitly. Color/mastering identity is not audio fingerprint evidence.",
+          "corroboration_urls": [
+            "https://undergroundsolution.com/overmono-good-lies-xl-recordings-disc27039174n1.html",
+            "https://3345.nl/products/overmono-good-lies",
+            "https://shop.xlrecordings.com/release/362787-overmono-good-lies?lang=en_GB"
+          ]
+        },
+        {
+          "expected": {
+            "id": "a245f799-043d-5d7f-b94c-e9bea39d0caa",
+            "album_id": "13b82c68-880a-4619-93f3-ee9a78dd3d9e",
+            "release_id": "4006c557-a8ee-47ed-9e0d-41319c46a40e",
+            "title": "Cold Blooded",
+            "artist": "Overmono",
+            "track_number": "A5",
+            "duration_ms": null
+          },
+          "bpm": 147.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/overmono-good_lies/ckq-ak",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Cold Blooded",
+          "source_artist": "Overmono",
+          "source_release_title": "GOOD LIES (LTD CLEAR LP)",
+          "catalog_number": "05240911",
+          "source_slot_index": 5,
+          "source_position": "",
+          "identity_review": "Owned black LP 27039174 XL1300LP corroborated by linked exact shop SKU and release link; decks source is clear LP 05240911. Same XL album and full ordered twelve-slot list; no alternative mixes named. B1 Sugarrushhh/Sugarushhh spelling discrepancy retained explicitly. Color/mastering identity is not audio fingerprint evidence.",
+          "corroboration_urls": [
+            "https://undergroundsolution.com/overmono-good-lies-xl-recordings-disc27039174n1.html",
+            "https://3345.nl/products/overmono-good-lies",
+            "https://shop.xlrecordings.com/release/362787-overmono-good-lies?lang=en_GB"
+          ]
+        },
+        {
+          "expected": {
+            "id": "1afee9b3-cead-5593-b87a-3bd37e9475ba",
+            "album_id": "13b82c68-880a-4619-93f3-ee9a78dd3d9e",
+            "release_id": "4006c557-a8ee-47ed-9e0d-41319c46a40e",
+            "title": "Skulled",
+            "artist": "Overmono",
+            "track_number": "A6",
+            "duration_ms": null
+          },
+          "bpm": 107.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/overmono-good_lies/ckq-ak",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Skulled",
+          "source_artist": "Overmono",
+          "source_release_title": "GOOD LIES (LTD CLEAR LP)",
+          "catalog_number": "05240911",
+          "source_slot_index": 6,
+          "source_position": "",
+          "identity_review": "Owned black LP 27039174 XL1300LP corroborated by linked exact shop SKU and release link; decks source is clear LP 05240911. Same XL album and full ordered twelve-slot list; no alternative mixes named. B1 Sugarrushhh/Sugarushhh spelling discrepancy retained explicitly. Color/mastering identity is not audio fingerprint evidence.",
+          "corroboration_urls": [
+            "https://undergroundsolution.com/overmono-good-lies-xl-recordings-disc27039174n1.html",
+            "https://3345.nl/products/overmono-good-lies",
+            "https://shop.xlrecordings.com/release/362787-overmono-good-lies?lang=en_GB"
+          ]
+        },
+        {
+          "expected": {
+            "id": "4ea7df56-4eec-5655-add7-37e7e0fce2ff",
+            "album_id": "13b82c68-880a-4619-93f3-ee9a78dd3d9e",
+            "release_id": "4006c557-a8ee-47ed-9e0d-41319c46a40e",
+            "title": "Sugarrushhh",
+            "artist": "Overmono",
+            "track_number": "B1",
+            "duration_ms": null
+          },
+          "bpm": 155.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/overmono-good_lies/ckq-ak",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Sugarushhh",
+          "source_artist": "Overmono",
+          "source_release_title": "GOOD LIES (LTD CLEAR LP)",
+          "catalog_number": "05240911",
+          "source_slot_index": 7,
+          "source_position": "B",
+          "identity_review": "Owned black LP 27039174 XL1300LP corroborated by linked exact shop SKU and release link; decks source is clear LP 05240911. Same XL album and full ordered twelve-slot list; no alternative mixes named. B1 Sugarrushhh/Sugarushhh spelling discrepancy retained explicitly. Color/mastering identity is not audio fingerprint evidence.",
+          "corroboration_urls": [
+            "https://undergroundsolution.com/overmono-good-lies-xl-recordings-disc27039174n1.html",
+            "https://3345.nl/products/overmono-good-lies",
+            "https://shop.xlrecordings.com/release/362787-overmono-good-lies?lang=en_GB"
+          ]
+        },
+        {
+          "expected": {
+            "id": "790fa1ef-161b-55bf-92f3-6f3d26ea9d83",
+            "album_id": "13b82c68-880a-4619-93f3-ee9a78dd3d9e",
+            "release_id": "4006c557-a8ee-47ed-9e0d-41319c46a40e",
+            "title": "Calon",
+            "artist": "Overmono",
+            "track_number": "B2",
+            "duration_ms": null
+          },
+          "bpm": 119.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/overmono-good_lies/ckq-ak",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Calon",
+          "source_artist": "Overmono",
+          "source_release_title": "GOOD LIES (LTD CLEAR LP)",
+          "catalog_number": "05240911",
+          "source_slot_index": 8,
+          "source_position": "",
+          "identity_review": "Owned black LP 27039174 XL1300LP corroborated by linked exact shop SKU and release link; decks source is clear LP 05240911. Same XL album and full ordered twelve-slot list; no alternative mixes named. B1 Sugarrushhh/Sugarushhh spelling discrepancy retained explicitly. Color/mastering identity is not audio fingerprint evidence.",
+          "corroboration_urls": [
+            "https://undergroundsolution.com/overmono-good-lies-xl-recordings-disc27039174n1.html",
+            "https://3345.nl/products/overmono-good-lies",
+            "https://shop.xlrecordings.com/release/362787-overmono-good-lies?lang=en_GB"
+          ]
+        },
+        {
+          "expected": {
+            "id": "e64538a6-2738-5040-b6ec-1b4f00385f05",
+            "album_id": "13b82c68-880a-4619-93f3-ee9a78dd3d9e",
+            "release_id": "4006c557-a8ee-47ed-9e0d-41319c46a40e",
+            "title": "Is U",
+            "artist": "Overmono",
+            "track_number": "B3",
+            "duration_ms": null
+          },
+          "bpm": 87.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/overmono-good_lies/ckq-ak",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Is U",
+          "source_artist": "Overmono",
+          "source_release_title": "GOOD LIES (LTD CLEAR LP)",
+          "catalog_number": "05240911",
+          "source_slot_index": 9,
+          "source_position": "",
+          "identity_review": "Owned black LP 27039174 XL1300LP corroborated by linked exact shop SKU and release link; decks source is clear LP 05240911. Same XL album and full ordered twelve-slot list; no alternative mixes named. B1 Sugarrushhh/Sugarushhh spelling discrepancy retained explicitly. Color/mastering identity is not audio fingerprint evidence.",
+          "corroboration_urls": [
+            "https://undergroundsolution.com/overmono-good-lies-xl-recordings-disc27039174n1.html",
+            "https://3345.nl/products/overmono-good-lies",
+            "https://shop.xlrecordings.com/release/362787-overmono-good-lies?lang=en_GB"
+          ]
+        },
+        {
+          "expected": {
+            "id": "e64bab73-616d-5115-b30d-e1136135e644",
+            "album_id": "13b82c68-880a-4619-93f3-ee9a78dd3d9e",
+            "release_id": "4006c557-a8ee-47ed-9e0d-41319c46a40e",
+            "title": "Vermonly",
+            "artist": "Overmono",
+            "track_number": "B4",
+            "duration_ms": null
+          },
+          "bpm": 133.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/overmono-good_lies/ckq-ak",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Vermonly",
+          "source_artist": "Overmono",
+          "source_release_title": "GOOD LIES (LTD CLEAR LP)",
+          "catalog_number": "05240911",
+          "source_slot_index": 10,
+          "source_position": "",
+          "identity_review": "Owned black LP 27039174 XL1300LP corroborated by linked exact shop SKU and release link; decks source is clear LP 05240911. Same XL album and full ordered twelve-slot list; no alternative mixes named. B1 Sugarrushhh/Sugarushhh spelling discrepancy retained explicitly. Color/mastering identity is not audio fingerprint evidence.",
+          "corroboration_urls": [
+            "https://undergroundsolution.com/overmono-good-lies-xl-recordings-disc27039174n1.html",
+            "https://3345.nl/products/overmono-good-lies",
+            "https://shop.xlrecordings.com/release/362787-overmono-good-lies?lang=en_GB"
+          ]
+        },
+        {
+          "expected": {
+            "id": "3c0112cf-61ab-5870-bfcc-9f155d70526e",
+            "album_id": "13b82c68-880a-4619-93f3-ee9a78dd3d9e",
+            "release_id": "4006c557-a8ee-47ed-9e0d-41319c46a40e",
+            "title": "So U Kno",
+            "artist": "Overmono",
+            "track_number": "B5",
+            "duration_ms": null
+          },
+          "bpm": 130.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/overmono-good_lies/ckq-ak",
+          "retrieved_at": "2026-11-27",
+          "source_title": "So U Kno",
+          "source_artist": "Overmono",
+          "source_release_title": "GOOD LIES (LTD CLEAR LP)",
+          "catalog_number": "05240911",
+          "source_slot_index": 11,
+          "source_position": "",
+          "identity_review": "Owned black LP 27039174 XL1300LP corroborated by linked exact shop SKU and release link; decks source is clear LP 05240911. Same XL album and full ordered twelve-slot list; no alternative mixes named. B1 Sugarrushhh/Sugarushhh spelling discrepancy retained explicitly. Color/mastering identity is not audio fingerprint evidence.",
+          "corroboration_urls": [
+            "https://undergroundsolution.com/overmono-good-lies-xl-recordings-disc27039174n1.html",
+            "https://3345.nl/products/overmono-good-lies",
+            "https://shop.xlrecordings.com/release/362787-overmono-good-lies?lang=en_GB"
+          ]
+        },
+        {
+          "expected": {
+            "id": "73301a25-3390-536c-902a-41bc3db57cb2",
+            "album_id": "13b82c68-880a-4619-93f3-ee9a78dd3d9e",
+            "release_id": "4006c557-a8ee-47ed-9e0d-41319c46a40e",
+            "title": "Calling Out",
+            "artist": "Overmono",
+            "track_number": "B6",
+            "duration_ms": null
+          },
+          "bpm": 142.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/overmono-good_lies/ckq-ak",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Calling Out",
+          "source_artist": "Overmono",
+          "source_release_title": "GOOD LIES (LTD CLEAR LP)",
+          "catalog_number": "05240911",
+          "source_slot_index": 12,
+          "source_position": "",
+          "identity_review": "Owned black LP 27039174 XL1300LP corroborated by linked exact shop SKU and release link; decks source is clear LP 05240911. Same XL album and full ordered twelve-slot list; no alternative mixes named. B1 Sugarrushhh/Sugarushhh spelling discrepancy retained explicitly. Color/mastering identity is not audio fingerprint evidence.",
+          "corroboration_urls": [
+            "https://undergroundsolution.com/overmono-good-lies-xl-recordings-disc27039174n1.html",
+            "https://3345.nl/products/overmono-good-lies",
+            "https://shop.xlrecordings.com/release/362787-overmono-good-lies?lang=en_GB"
+          ]
+        }
+      ]
+    },
+    {
+      "expected": {
+        "id": "1ee9d26c-08c1-4ea3-8402-d2fd801fe52e",
+        "album_id": "b87cbb67-7e73-426b-9697-88bb8cd819de",
+        "discogs_release_id": 2989745,
+        "title": "Moxa Vol.1 | Follow The X",
+        "artist": "Various",
+        "label": "Rebirth",
+        "catalog_number": "REB059",
+        "source": "collection",
+        "has_vinyl": 1
+      },
+      "recover_missing_tracks": true,
+      "tracklist_sources": [
+        "https://www.mushimushirecords.co.uk/collections/house/products/various-moxa-volume-1-follow-the-x-rebirth-reb059",
+        "https://lighthouserecords.jp/?pid=33341589"
+      ],
+      "tracklist_review": "Finite pressing/catalog review; complete listed vinyl positions retained; not freshly verified official Discogs metadata.",
+      "tracks": [
+        {
+          "expected": {
+            "id": "fcd504f7-7b7d-5c52-8532-c4d50a26b047",
+            "album_id": "b87cbb67-7e73-426b-9697-88bb8cd819de",
+            "release_id": "1ee9d26c-08c1-4ea3-8402-d2fd801fe52e",
+            "title": "Winterflower",
+            "artist": "Larry Heard",
+            "track_number": "A",
+            "duration_ms": null
+          },
+          "bpm": 123.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/larry_heard-moodymann-osunlade-moxa_vol1_-_follow_the_x/by0-b9",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Larry Heard - Winterflower",
+          "source_artist": "Larry Heard / Moodymann / Osunlade",
+          "source_release_title": "MOXA VOL.1 - FOLLOW THE X",
+          "catalog_number": "REB059",
+          "source_slot_index": 1,
+          "source_position": "",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        },
+        {
+          "expected": {
+            "id": "4bdb4cf5-a723-5fbd-9545-63ebf5596d3f",
+            "album_id": "b87cbb67-7e73-426b-9697-88bb8cd819de",
+            "release_id": "1ee9d26c-08c1-4ea3-8402-d2fd801fe52e",
+            "title": "I'd Rather Be Lonely",
+            "artist": "Moodymann",
+            "track_number": "B1",
+            "duration_ms": null
+          },
+          "bpm": 128.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/larry_heard-moodymann-osunlade-moxa_vol1_-_follow_the_x/by0-b9",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Moodymann - Id Rather be Lonely",
+          "source_artist": "Larry Heard / Moodymann / Osunlade",
+          "source_release_title": "MOXA VOL.1 - FOLLOW THE X",
+          "catalog_number": "REB059",
+          "source_slot_index": 2,
+          "source_position": "",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        },
+        {
+          "expected": {
+            "id": "34735106-c62c-57a0-b117-d1acf3ed9eb1",
+            "album_id": "b87cbb67-7e73-426b-9697-88bb8cd819de",
+            "release_id": "1ee9d26c-08c1-4ea3-8402-d2fd801fe52e",
+            "title": "Moxa's Theme",
+            "artist": "Osunlade",
+            "track_number": "B2",
+            "duration_ms": null
+          },
+          "bpm": 120.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/larry_heard-moodymann-osunlade-moxa_vol1_-_follow_the_x/by0-b9",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Osunlade - Moxas theme",
+          "source_artist": "Larry Heard / Moodymann / Osunlade",
+          "source_release_title": "MOXA VOL.1 - FOLLOW THE X",
+          "catalog_number": "REB059",
+          "source_slot_index": 3,
+          "source_position": "",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        }
+      ]
+    },
+    {
+      "expected": {
+        "id": "7910593a-0781-4859-8099-a3cc03d0f6e9",
+        "album_id": "139ec1d3-c628-4cb7-af54-d71c90219351",
+        "discogs_release_id": 24680399,
+        "title": "inex013",
+        "artist": "Various",
+        "label": "Inhale Exhale Records",
+        "catalog_number": "inex013",
+        "source": "collection",
+        "has_vinyl": 1
+      },
+      "recover_missing_tracks": true,
+      "tracklist_sources": [
+        "https://wordandsound.net/release/137234-InEx013-VA-InEx013",
+        "https://inhaleexhalerecords.bandcamp.com/album/inhale-exhale-v-a-013"
+      ],
+      "tracklist_review": "Finite pressing/catalog review; complete listed vinyl positions retained; not freshly verified official Discogs metadata.",
+      "tracks": [
+        {
+          "expected": {
+            "id": "adf02c86-0b1c-590a-8310-cd93c0065088",
+            "album_id": "139ec1d3-c628-4cb7-af54-d71c90219351",
+            "release_id": "7910593a-0781-4859-8099-a3cc03d0f6e9",
+            "title": "Stay",
+            "artist": "Luvless",
+            "track_number": "A1",
+            "duration_ms": null
+          },
+          "bpm": 118.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/various_artists-inex013/ck1-n8",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Luvless – Stay",
+          "source_artist": "Various Artists",
+          "source_release_title": "INEX013 (VINYL ONLY)",
+          "catalog_number": "InEx013",
+          "source_slot_index": 1,
+          "source_position": "A",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        },
+        {
+          "expected": {
+            "id": "2510ca86-5846-54c7-b80a-9c402333262b",
+            "album_id": "139ec1d3-c628-4cb7-af54-d71c90219351",
+            "release_id": "7910593a-0781-4859-8099-a3cc03d0f6e9",
+            "title": "Life In Colors",
+            "artist": "Luca Olivotto",
+            "track_number": "A2",
+            "duration_ms": null
+          },
+          "bpm": 126.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/various_artists-inex013/ck1-n8",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Luca Olivotto – Life In Colors",
+          "source_artist": "Various Artists",
+          "source_release_title": "INEX013 (VINYL ONLY)",
+          "catalog_number": "InEx013",
+          "source_slot_index": 2,
+          "source_position": "",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        },
+        {
+          "expected": {
+            "id": "eec8eb9c-4156-570b-983f-8116652e5e8f",
+            "album_id": "139ec1d3-c628-4cb7-af54-d71c90219351",
+            "release_id": "7910593a-0781-4859-8099-a3cc03d0f6e9",
+            "title": "All About The Jazz",
+            "artist": "Das Carma",
+            "track_number": "A3",
+            "duration_ms": null
+          },
+          "bpm": 121.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/various_artists-inex013/ck1-n8",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Das Carma – All About The Jazz",
+          "source_artist": "Various Artists",
+          "source_release_title": "INEX013 (VINYL ONLY)",
+          "catalog_number": "InEx013",
+          "source_slot_index": 3,
+          "source_position": "",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        },
+        {
+          "expected": {
+            "id": "4d64caea-3508-5d77-90b0-1154da46ebbf",
+            "album_id": "139ec1d3-c628-4cb7-af54-d71c90219351",
+            "release_id": "7910593a-0781-4859-8099-a3cc03d0f6e9",
+            "title": "Marimba Sax",
+            "artist": "Craftsmanship & Sischke",
+            "track_number": "B1",
+            "duration_ms": null
+          },
+          "bpm": 124.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/various_artists-inex013/ck1-n8",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Craftsmanship & Sischke – Marimba Sax",
+          "source_artist": "Various Artists",
+          "source_release_title": "INEX013 (VINYL ONLY)",
+          "catalog_number": "InEx013",
+          "source_slot_index": 4,
+          "source_position": "B",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        },
+        {
+          "expected": {
+            "id": "ffd2a0ad-8e44-5b64-a233-9de091c3904d",
+            "album_id": "139ec1d3-c628-4cb7-af54-d71c90219351",
+            "release_id": "7910593a-0781-4859-8099-a3cc03d0f6e9",
+            "title": "You & I",
+            "artist": "Bajazo",
+            "track_number": "B2",
+            "duration_ms": null
+          },
+          "bpm": 128.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/various_artists-inex013/ck1-n8",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Bajazo – You & I",
+          "source_artist": "Various Artists",
+          "source_release_title": "INEX013 (VINYL ONLY)",
+          "catalog_number": "InEx013",
+          "source_slot_index": 5,
+          "source_position": "",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        },
+        {
+          "expected": {
+            "id": "bc75f47a-fc78-5e7d-a8dc-a10450baec0b",
+            "album_id": "139ec1d3-c628-4cb7-af54-d71c90219351",
+            "release_id": "7910593a-0781-4859-8099-a3cc03d0f6e9",
+            "title": "Return To (Simeon)",
+            "artist": "#1 Dads",
+            "track_number": "B3",
+            "duration_ms": null
+          },
+          "bpm": 91.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/various_artists-inex013/ck1-n8",
+          "retrieved_at": "2026-11-27",
+          "source_title": "1 Dads – Return To (Simeon)",
+          "source_artist": "Various Artists",
+          "source_release_title": "INEX013 (VINYL ONLY)",
+          "catalog_number": "InEx013",
+          "source_slot_index": 6,
+          "source_position": "",
+          "identity_review": "Primary distributor Wordandsound InEx013/4251804138888 confirms vinyl-only B3 #1 Dads – Return To (Simeon). decks drops # in artist typography; exact catalog, six-slot order and Simeon version retained. Bandcamp digital has only five tracks, never substituted.",
+          "corroboration_urls": [
+            "https://wordandsound.net/release/137234-InEx013-VA-InEx013",
+            "https://inhaleexhalerecords.bandcamp.com/album/inhale-exhale-v-a-013"
+          ]
+        }
+      ]
+    },
+    {
+      "expected": {
+        "id": "080b9d3f-ddd0-4447-94c6-64b908dae586",
+        "album_id": "d75442bb-a8a5-43ea-a233-90470d811a0a",
+        "discogs_release_id": 36805180,
+        "title": "I Adore You",
+        "artist": "Hugel, Topic, Arash, Daecolm",
+        "label": "Astralwerks",
+        "catalog_number": "602478884559",
+        "source": "collection",
+        "has_vinyl": 1
+      },
+      "recover_missing_tracks": false,
+      "tracklist_sources": [],
+      "tracklist_review": "Finite pressing/catalog review; complete listed vinyl positions retained; not freshly verified official Discogs metadata.",
+      "tracks": [
+        {
+          "expected": {
+            "id": "ea162dfd-b721-5940-a025-778c4340b1c6",
+            "album_id": "d75442bb-a8a5-43ea-a233-90470d811a0a",
+            "release_id": "080b9d3f-ddd0-4447-94c6-64b908dae586",
+            "title": "I Adore You",
+            "artist": "Hugel, Topic (5), Arash, Daecolm",
+            "track_number": "A",
+            "duration_ms": 214000
+          },
+          "bpm": 119.996,
+          "provider": "reccobeats",
+          "url": "https://api.reccobeats.com/v1/track/e5d91391-436f-4cef-9dc8-7e7feecc4fe3/audio-features",
+          "retrieved_at": "2026-11-27",
+          "source_title": "I Adore You",
+          "source_artist": "HUGEL, Topic, Arash, Daecolm",
+          "recording": {
+            "id": "e5d91391-436f-4cef-9dc8-7e7feecc4fe3",
+            "trackTitle": "I Adore You",
+            "artists": [
+              {
+                "id": "f6d7329f-fa33-45b6-80dc-8bff54985788",
+                "name": "HUGEL",
+                "href": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+              },
+              {
+                "id": "7269d1b0-b26f-46ed-8501-29ee030f1f01",
+                "name": "Topic",
+                "href": "https://open.spotify.com/artist/0u6GtibW46tFX7koQ6uNJZ"
+              },
+              {
+                "id": "1c59126a-5397-4244-83d8-0b479feaf2ba",
+                "name": "Arash",
+                "href": "https://open.spotify.com/artist/7hQmAXAzWI6D350VTgkKTG"
+              },
+              {
+                "id": "a5cea7b3-8289-4f0c-a985-05eeccdc9f0d",
+                "name": "Daecolm",
+                "href": "https://open.spotify.com/artist/1IFAU4mznUcfPVP9z2c24N"
+              }
+            ],
+            "durationMs": 214000,
+            "isrc": "DECE72401347",
+            "href": "https://open.spotify.com/track/5K2HRG1BFULPUQ0qTX8IBN"
+          },
+          "features": {
+            "id": "e5d91391-436f-4cef-9dc8-7e7feecc4fe3",
+            "href": "https://open.spotify.com/track/5K2HRG1BFULPUQ0qTX8IBN",
+            "isrc": "DECE72401347",
+            "acousticness": 0.00926,
+            "danceability": 0.704,
+            "energy": 0.787,
+            "instrumentalness": 0.00538,
+            "key": 11,
+            "liveness": 0.159,
+            "loudness": -6.751,
+            "mode": 0,
+            "speechiness": 0.0462,
+            "tempo": 119.996,
+            "valence": 0.31
+          },
+          "identity_review": "Full named mix/title and every credited artist reviewed. Discogs Topic (5) is the disambiguated artist Topic; J. Balvin corresponds to J Balvin. Complete artist set and duration corroborated within max(3s,1%). Features bind the same ReccoBeats ID and ISRC. No existing recording/streaming ID or duration changed.",
+          "corroboration_urls": [
+            "https://shop.capitolmusic.com/products/i-adore-you-i-adore-you-with-j-balvin-ellie-goulding-7"
+          ],
+          "duplicate_review": "First search page has multiple same-title/artist/duration rows, all same ISRC DECE72401347. Selected highest-popularity exact recording; not distinct mixes. Second page not fetched because target already uniquely identified by ISRC/full artist/duration."
+        },
+        {
+          "expected": {
+            "id": "7ea232dc-0233-5315-afa9-747feda64fa1",
+            "album_id": "d75442bb-a8a5-43ea-a233-90470d811a0a",
+            "release_id": "080b9d3f-ddd0-4447-94c6-64b908dae586",
+            "title": "I Adore You",
+            "artist": "Hugel, J. Balvin, Ellie Goulding, Topic (5), Arash, Daecolm",
+            "track_number": "B",
+            "duration_ms": 180000
+          },
+          "bpm": 119.978,
+          "provider": "reccobeats",
+          "url": "https://api.reccobeats.com/v1/track/534ccb9a-2995-40fa-9980-11f63cadb977/audio-features",
+          "retrieved_at": "2026-11-27",
+          "source_title": "I Adore You",
+          "source_artist": "HUGEL, J Balvin, Ellie Goulding, Topic, Arash, Daecolm",
+          "recording": {
+            "id": "534ccb9a-2995-40fa-9980-11f63cadb977",
+            "trackTitle": "I Adore You",
+            "artists": [
+              {
+                "id": "f6d7329f-fa33-45b6-80dc-8bff54985788",
+                "name": "HUGEL",
+                "href": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+              },
+              {
+                "id": "9dfda751-74ef-4224-a977-f9a99d82f1a5",
+                "name": "J Balvin",
+                "href": "https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5"
+              },
+              {
+                "id": "934ad7c4-6a7d-4344-a769-3dc64641ca28",
+                "name": "Ellie Goulding",
+                "href": "https://open.spotify.com/artist/0X2BH1fck6amBIoJhDVmmJ"
+              },
+              {
+                "id": "7269d1b0-b26f-46ed-8501-29ee030f1f01",
+                "name": "Topic",
+                "href": "https://open.spotify.com/artist/0u6GtibW46tFX7koQ6uNJZ"
+              },
+              {
+                "id": "1c59126a-5397-4244-83d8-0b479feaf2ba",
+                "name": "Arash",
+                "href": "https://open.spotify.com/artist/7hQmAXAzWI6D350VTgkKTG"
+              },
+              {
+                "id": "a5cea7b3-8289-4f0c-a985-05eeccdc9f0d",
+                "name": "Daecolm",
+                "href": "https://open.spotify.com/artist/1IFAU4mznUcfPVP9z2c24N"
+              }
+            ],
+            "durationMs": 180000,
+            "isrc": "DECE72402479",
+            "href": "https://open.spotify.com/track/0alYUW5w1dndJXH9KRILxH"
+          },
+          "features": {
+            "id": "534ccb9a-2995-40fa-9980-11f63cadb977",
+            "href": "https://open.spotify.com/track/0alYUW5w1dndJXH9KRILxH",
+            "isrc": "DECE72402479",
+            "acousticness": 0.0121,
+            "danceability": 0.697,
+            "energy": 0.8,
+            "instrumentalness": 0.0122,
+            "key": 11,
+            "liveness": 0.512,
+            "loudness": -6.033,
+            "mode": 0,
+            "speechiness": 0.0656,
+            "tempo": 119.978,
+            "valence": 0.388
+          },
+          "identity_review": "Full named mix/title and every credited artist reviewed. Discogs Topic (5) is the disambiguated artist Topic; J. Balvin corresponds to J Balvin. Complete artist set and duration corroborated within max(3s,1%). Features bind the same ReccoBeats ID and ISRC. No existing recording/streaming ID or duration changed.",
+          "corroboration_urls": [
+            "https://shop.capitolmusic.com/products/i-adore-you-i-adore-you-with-j-balvin-ellie-goulding-7"
+          ]
+        }
+      ]
+    },
+    {
+      "expected": {
+        "id": "77694575-efdf-4da9-b6cc-1d33987fd140",
+        "album_id": "e2e90034-a4e9-457c-bffa-3d4e7a9cbbaa",
+        "discogs_release_id": 37592052,
+        "title": "For The Rainbow",
+        "artist": "Leon Ware",
+        "label": "Cataleya Music",
+        "catalog_number": "CAT 017",
+        "source": "collection",
+        "has_vinyl": 1
+      },
+      "recover_missing_tracks": false,
+      "tracklist_sources": [],
+      "tracklist_review": "Finite pressing/catalog review; complete listed vinyl positions retained; not freshly verified official Discogs metadata.",
+      "tracks": [
+        {
+          "expected": {
+            "id": "7fcf3c89-f825-5008-bd3b-d69a60db3f4b",
+            "album_id": "e2e90034-a4e9-457c-bffa-3d4e7a9cbbaa",
+            "release_id": "77694575-efdf-4da9-b6cc-1d33987fd140",
+            "title": "For The Rainbow (Coflo's Original Retouch)",
+            "artist": "Leon Ware",
+            "track_number": "A1",
+            "duration_ms": 454000
+          },
+          "bpm": 119.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/leon_ware-for_the_rainbow/cqo-t1",
+          "retrieved_at": "2026-11-27",
+          "source_title": "For The Rainbow (Coflos Original Retouch)",
+          "source_artist": "Leon Ware",
+          "source_release_title": "FOR THE RAINBOW (REMIXES)",
+          "catalog_number": "CAT-017",
+          "source_slot_index": 1,
+          "source_position": "A",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        },
+        {
+          "expected": {
+            "id": "39e39b75-bf7e-551e-9e29-df01d2489d77",
+            "album_id": "e2e90034-a4e9-457c-bffa-3d4e7a9cbbaa",
+            "release_id": "77694575-efdf-4da9-b6cc-1d33987fd140",
+            "title": "For The Rainbow (Coflo's Remix)",
+            "artist": "Leon Ware",
+            "track_number": "A2",
+            "duration_ms": 440000
+          },
+          "bpm": 120.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/leon_ware-for_the_rainbow/cqo-t1",
+          "retrieved_at": "2026-11-27",
+          "source_title": "For The Rainbow (Coflos Remix)",
+          "source_artist": "Leon Ware",
+          "source_release_title": "FOR THE RAINBOW (REMIXES)",
+          "catalog_number": "CAT-017",
+          "source_slot_index": 2,
+          "source_position": "",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        },
+        {
+          "expected": {
+            "id": "48526267-be0d-5eca-9046-68f65b47a019",
+            "album_id": "e2e90034-a4e9-457c-bffa-3d4e7a9cbbaa",
+            "release_id": "77694575-efdf-4da9-b6cc-1d33987fd140",
+            "title": "For The Rainbow (Coflo's Backside Mix)",
+            "artist": "Leon Ware",
+            "track_number": "B1",
+            "duration_ms": 364000
+          },
+          "bpm": 120.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/leon_ware-for_the_rainbow/cqo-t1",
+          "retrieved_at": "2026-11-27",
+          "source_title": "For The Rainbow (Coflos Backside Mix)",
+          "source_artist": "Leon Ware",
+          "source_release_title": "FOR THE RAINBOW (REMIXES)",
+          "catalog_number": "CAT-017",
+          "source_slot_index": 3,
+          "source_position": "B",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        },
+        {
+          "expected": {
+            "id": "9baaf87a-6fb0-5658-b93a-913529090498",
+            "album_id": "e2e90034-a4e9-457c-bffa-3d4e7a9cbbaa",
+            "release_id": "77694575-efdf-4da9-b6cc-1d33987fd140",
+            "title": "For The Rainbow (Laroye's Remix)",
+            "artist": "Leon Ware",
+            "track_number": "B2",
+            "duration_ms": 431000
+          },
+          "bpm": 120.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/leon_ware-for_the_rainbow/cqo-t1",
+          "retrieved_at": "2026-11-27",
+          "source_title": "For The Rainbow (Laroyes Remix)",
+          "source_artist": "Leon Ware",
+          "source_release_title": "FOR THE RAINBOW (REMIXES)",
+          "catalog_number": "CAT-017",
+          "source_slot_index": 4,
+          "source_position": "",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        }
+      ]
+    },
+    {
+      "expected": {
+        "id": "8937f129-0dc9-420c-b0a6-ccae0977b34e",
+        "album_id": "1f5a38cf-d05e-4040-a996-98d4826fa1e8",
+        "discogs_release_id": 5894499,
+        "title": "Red Runner",
+        "artist": "Wayne Snow",
+        "label": "Tartelet Records",
+        "catalog_number": "TART029",
+        "source": "collection",
+        "has_vinyl": 1
+      },
+      "recover_missing_tracks": false,
+      "tracklist_sources": [],
+      "tracklist_review": "Finite pressing/catalog review; complete listed vinyl positions retained; not freshly verified official Discogs metadata.",
+      "tracks": [
+        {
+          "expected": {
+            "id": "297babf0-b3b4-5910-8f51-39a81581a21c",
+            "album_id": "1f5a38cf-d05e-4040-a996-98d4826fa1e8",
+            "release_id": "8937f129-0dc9-420c-b0a6-ccae0977b34e",
+            "title": "Red Runner",
+            "artist": "Wayne Snow",
+            "track_number": "A1",
+            "duration_ms": 0
+          },
+          "bpm": 125.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/wayne_snow-red_runner_ep/c3q-dq",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Red Runner",
+          "source_artist": "Wayne Snow",
+          "source_release_title": "RED RUNNER EP (SESSION VICTIM & GLENN ASTRO RMXS)",
+          "catalog_number": "Tart029",
+          "source_slot_index": 1,
+          "source_position": "",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        },
+        {
+          "expected": {
+            "id": "4f865f57-2002-51c3-80ac-6fda94d66834",
+            "album_id": "1f5a38cf-d05e-4040-a996-98d4826fa1e8",
+            "release_id": "8937f129-0dc9-420c-b0a6-ccae0977b34e",
+            "title": "Under The Blue Moon",
+            "artist": "Wayne Snow",
+            "track_number": "A2",
+            "duration_ms": 0
+          },
+          "bpm": 128.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/wayne_snow-red_runner_ep/c3q-dq",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Under The Blue Moon",
+          "source_artist": "Wayne Snow",
+          "source_release_title": "RED RUNNER EP (SESSION VICTIM & GLENN ASTRO RMXS)",
+          "catalog_number": "Tart029",
+          "source_slot_index": 2,
+          "source_position": "",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        },
+        {
+          "expected": {
+            "id": "32bce68e-c0e3-5840-b9a3-2545344682c8",
+            "album_id": "1f5a38cf-d05e-4040-a996-98d4826fa1e8",
+            "release_id": "8937f129-0dc9-420c-b0a6-ccae0977b34e",
+            "title": "Red Runner (Glenn Astro & IMYRMIND Remix)",
+            "artist": "Wayne Snow",
+            "track_number": "B1",
+            "duration_ms": 0
+          },
+          "bpm": 121.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/wayne_snow-red_runner_ep/c3q-dq",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Glenn Astro & Imyrmind Remix - Red Runner",
+          "source_artist": "Wayne Snow",
+          "source_release_title": "RED RUNNER EP (SESSION VICTIM & GLENN ASTRO RMXS)",
+          "catalog_number": "Tart029",
+          "source_slot_index": 3,
+          "source_position": "",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        },
+        {
+          "expected": {
+            "id": "6b7ba186-5787-5080-a2ee-86f7f9622706",
+            "album_id": "1f5a38cf-d05e-4040-a996-98d4826fa1e8",
+            "release_id": "8937f129-0dc9-420c-b0a6-ccae0977b34e",
+            "title": "Red Runner (Session Victim Remix)",
+            "artist": "Wayne Snow",
+            "track_number": "B2",
+            "duration_ms": 0
+          },
+          "bpm": 125.0,
+          "provider": "decks",
+          "url": "https://www.decks.de/track/wayne_snow-red_runner_ep/c3q-dq",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Session Victim Remix - Red Runner",
+          "source_artist": "Wayne Snow",
+          "source_release_title": "RED RUNNER EP (SESSION VICTIM & GLENN ASTRO RMXS)",
+          "catalog_number": "Tart029",
+          "source_slot_index": 4,
+          "source_position": "",
+          "identity_review": "Exact owned release artist/title/catalog and complete ordered vinyl named-mix list reviewed; source slot maps to expected local position. No mix/edit words discarded. Store BPM is an estimate, not audio verification."
+        }
+      ]
+    },
+    {
+      "expected": {
+        "id": "f7d64245-68ee-498e-a4e1-9c4977a15479",
+        "album_id": "34f1a623-981d-430b-9974-aba2e9fd6fb7",
+        "discogs_release_id": 1500473,
+        "title": "Safari Parte 1 (Club Adventures In Safari)",
+        "artist": "Jovanotti, Giuliano Sangiorgi",
+        "label": "Airplane! Europe",
+        "catalog_number": "ARP 0208",
+        "source": "collection",
+        "has_vinyl": 1
+      },
+      "recover_missing_tracks": false,
+      "tracklist_sources": [],
+      "tracklist_review": "Finite pressing/catalog review; complete listed vinyl positions retained; not freshly verified official Discogs metadata.",
+      "tracks": [
+        {
+          "expected": {
+            "id": "90b33457-fc58-5937-9209-474d81ad5a6a",
+            "album_id": "34f1a623-981d-430b-9974-aba2e9fd6fb7",
+            "release_id": "f7d64245-68ee-498e-a4e1-9c4977a15479",
+            "title": "Safari (Tommy Vee Vs Roy Malone Mix)",
+            "artist": "Jovanotti Feat. Giuliano Sangiorgi",
+            "track_number": "A1",
+            "duration_ms": 424000
+          },
+          "bpm": 129.972,
+          "provider": "reccobeats",
+          "url": "https://api.reccobeats.com/v1/track/e2099d65-7d9d-49c3-a733-96c5e0bd2151/audio-features",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Safari - Tommy Vee Vs Roy Malone Mix",
+          "source_artist": "Jovanotti, Giuliano Sangiorgi",
+          "recording": {
+            "id": "e2099d65-7d9d-49c3-a733-96c5e0bd2151",
+            "trackTitle": "Safari - Tommy Vee Vs Roy Malone Mix",
+            "artists": [
+              {
+                "id": "97f307f4-67c0-4d95-86e1-b90cbc755c1c",
+                "name": "Jovanotti",
+                "href": "https://open.spotify.com/artist/7tmMPdOmFvdRvbj2aWoiRi"
+              },
+              {
+                "id": "e6d40136-e9da-477d-abd7-2de6c51cff06",
+                "name": "Giuliano Sangiorgi",
+                "href": "https://open.spotify.com/artist/4nVlr3WO33XWrBFDwtUlW4"
+              }
+            ],
+            "durationMs": 421493,
+            "isrc": "ITUM70800858",
+            "href": "https://open.spotify.com/track/0BrthSQyZndvpWEH2TBYF9"
+          },
+          "features": {
+            "id": "e2099d65-7d9d-49c3-a733-96c5e0bd2151",
+            "href": "https://open.spotify.com/track/0BrthSQyZndvpWEH2TBYF9",
+            "isrc": "ITUM70800858",
+            "acousticness": 0.000138,
+            "danceability": 0.788,
+            "energy": 0.507,
+            "instrumentalness": 0.893,
+            "key": 9,
+            "liveness": 0.37,
+            "loudness": -8.968,
+            "mode": 1,
+            "speechiness": 0.0674,
+            "tempo": 129.972,
+            "valence": 0.869
+          },
+          "identity_review": "Full named mix/title and every credited artist reviewed. Discogs Topic (5) is the disambiguated artist Topic; J. Balvin corresponds to J Balvin. Complete artist set and duration corroborated within max(3s,1%). Features bind the same ReccoBeats ID and ISRC. No existing recording/streaming ID or duration changed.",
+          "corroboration_urls": [
+            "https://www.universalmusic.it/popular-music/album/safari-remix-club-adventures-in-safari_30201992126/"
+          ]
+        },
+        {
+          "expected": {
+            "id": "07206d2b-5b9b-5cf9-8b8f-88e3df7f52e4",
+            "album_id": "34f1a623-981d-430b-9974-aba2e9fd6fb7",
+            "release_id": "f7d64245-68ee-498e-a4e1-9c4977a15479",
+            "title": "Safari (Roy Malone King Mix)",
+            "artist": "Jovanotti Feat. Giuliano Sangiorgi",
+            "track_number": "A2",
+            "duration_ms": 281000
+          },
+          "bpm": null,
+          "unknown_reason": "Roy Malone King Mix: no exact recording in finite ReccoBeats search, no eligible exact GetSongBPM/decks result."
+        },
+        {
+          "expected": {
+            "id": "eded72eb-2130-58fd-a722-d984730eb75b",
+            "album_id": "34f1a623-981d-430b-9974-aba2e9fd6fb7",
+            "release_id": "f7d64245-68ee-498e-a4e1-9c4977a15479",
+            "title": "Safari (Andro.I.D. Dub Remix)",
+            "artist": "Jovanotti Feat. Giuliano Sangiorgi",
+            "track_number": "B1",
+            "duration_ms": 481000
+          },
+          "bpm": null,
+          "unknown_reason": "Andro.I.D. Dub Remix: candidate duration 470626ms vs owned 481000ms exceeds max(3s,1%); no transfer or duration rewrite."
+        },
+        {
+          "expected": {
+            "id": "16de4a28-3c22-5a67-a527-396b31e43c98",
+            "album_id": "34f1a623-981d-430b-9974-aba2e9fd6fb7",
+            "release_id": "f7d64245-68ee-498e-a4e1-9c4977a15479",
+            "title": "Safari (Andro.I.D. Remix)",
+            "artist": "Jovanotti Feat. Giuliano Sangiorgi",
+            "track_number": "B2",
+            "duration_ms": 332000
+          },
+          "bpm": 130.021,
+          "provider": "reccobeats",
+          "url": "https://api.reccobeats.com/v1/track/14b79ec7-30bf-4b5a-829b-0762510a2113/audio-features",
+          "retrieved_at": "2026-11-27",
+          "source_title": "Safari - Andro.i.d. Remix",
+          "source_artist": "Jovanotti, Giuliano Sangiorgi",
+          "recording": {
+            "id": "14b79ec7-30bf-4b5a-829b-0762510a2113",
+            "trackTitle": "Safari - Andro.i.d. Remix",
+            "artists": [
+              {
+                "id": "97f307f4-67c0-4d95-86e1-b90cbc755c1c",
+                "name": "Jovanotti",
+                "href": "https://open.spotify.com/artist/7tmMPdOmFvdRvbj2aWoiRi"
+              },
+              {
+                "id": "e6d40136-e9da-477d-abd7-2de6c51cff06",
+                "name": "Giuliano Sangiorgi",
+                "href": "https://open.spotify.com/artist/4nVlr3WO33XWrBFDwtUlW4"
+              }
+            ],
+            "durationMs": 331306,
+            "isrc": "ITUM70800856",
+            "href": "https://open.spotify.com/track/2AT1lxsLwCInzg3I9WroqB"
+          },
+          "features": {
+            "id": "14b79ec7-30bf-4b5a-829b-0762510a2113",
+            "href": "https://open.spotify.com/track/2AT1lxsLwCInzg3I9WroqB",
+            "isrc": "ITUM70800856",
+            "acousticness": 0.0396,
+            "danceability": 0.748,
+            "energy": 0.87,
+            "instrumentalness": 2e-05,
+            "key": 9,
+            "liveness": 0.222,
+            "loudness": -6.573,
+            "mode": 1,
+            "speechiness": 0.0826,
+            "tempo": 130.021,
+            "valence": 0.705
+          },
+          "identity_review": "Full named mix/title and every credited artist reviewed. Discogs Topic (5) is the disambiguated artist Topic; J. Balvin corresponds to J Balvin. Complete artist set and duration corroborated within max(3s,1%). Features bind the same ReccoBeats ID and ISRC. No existing recording/streaming ID or duration changed.",
+          "corroboration_urls": [
+            "https://www.universalmusic.it/popular-music/album/safari-remix-club-adventures-in-safari_30201992126/"
+          ]
+        }
+      ]
+    }
+  ]
+}

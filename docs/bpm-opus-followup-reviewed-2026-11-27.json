@@ -1,0 +1,174 @@
+{
+  "scope": "Only owned Discogs 182427 / OP-3 / A, Opus III Fine Day",
+  "reviewed_at": "2026-11-27",
+  "releases": [
+    {
+      "expected": {
+        "id": "de9c51ca-beb9-4555-a4a4-cfd02800b0a2",
+        "album_id": "8e457e99-d094-4153-92f6-80e688d57753",
+        "discogs_release_id": 182427,
+        "title": "Fine Day",
+        "artist": "Opus III",
+        "label": "Not On Label",
+        "catalog_number": "OP-3",
+        "source": "collection",
+        "has_vinyl": 1
+      },
+      "recover_missing_tracks": false,
+      "tracklist_sources": [
+        "https://www.chartsurfer.de/artist/opus-iii/it-s-a-fine-day-song_fffuc.html",
+        "https://www.popsike.com/OPUS-III-Fine-Day-UK-1track-promo-12-1992-NR-MINT/384684582259.html",
+        "https://eil.com/shop/moreinfo.asp?catalogid=6304"
+      ],
+      "tracklist_review": "Existing recovered A slot retained. Exact OP-3/OP3 one-sided Strictly Upfront promo corroborated by two seller label photos and Eil pressing description; no official Discogs tree claimed. A versus auction A1 remains explicit; no identity or duration rewrite.",
+      "tracks": [
+        {
+          "expected": {
+            "id": "dd95cba8-b864-5f47-b22b-22c6e38d0a7e",
+            "album_id": "8e457e99-d094-4153-92f6-80e688d57753",
+            "release_id": "de9c51ca-beb9-4555-a4a4-cfd02800b0a2",
+            "title": "Fine Day",
+            "artist": "Opus III",
+            "track_number": "A",
+            "duration_ms": null
+          },
+          "bpm": 125.007,
+          "provider": "reccobeats",
+          "url": "https://api.reccobeats.com/v1/track/6ea72a8d-4cd0-4096-972d-bc33b720d249/audio-features",
+          "source_title": "It's a Fine Day",
+          "source_artist": "Opus III",
+          "recording": {
+            "id": "6ea72a8d-4cd0-4096-972d-bc33b720d249",
+            "trackTitle": "It's a Fine Day",
+            "artists": [
+              {
+                "id": "362a135d-41a2-40bc-ad3a-abdeb87d0879",
+                "name": "Opus III",
+                "href": "https://open.spotify.com/artist/1hQuWl1dueM7ChRUZRn05z"
+              }
+            ],
+            "durationMs": 330533,
+            "isrc": "GBAHS0104705",
+            "href": "https://open.spotify.com/track/67Hp634KZbo9B5WMsJOalE",
+            "popularity": 51
+          },
+          "features": {
+            "id": "6ea72a8d-4cd0-4096-972d-bc33b720d249",
+            "href": "https://open.spotify.com/track/67Hp634KZbo9B5WMsJOalE",
+            "isrc": "GBAHS0104705",
+            "acousticness": 0.115,
+            "danceability": 0.606,
+            "energy": 0.955,
+            "instrumentalness": 0.0547,
+            "key": 1,
+            "liveness": 0.15,
+            "loudness": -9.857,
+            "mode": 0,
+            "speechiness": 0.0462,
+            "tempo": 125.007,
+            "valence": 0.285
+          },
+          "source_album": {
+            "id": "96663043-fa99-4668-b3e1-131be9d35944",
+            "name": "Mind Fruit",
+            "albumType": "album",
+            "artists": [
+              {
+                "id": "362a135d-41a2-40bc-ad3a-abdeb87d0879",
+                "name": "Opus III",
+                "href": "https://open.spotify.com/artist/1hQuWl1dueM7ChRUZRn05z"
+              }
+            ],
+            "releaseDate": "1992",
+            "upc": "745099006563",
+            "label": "EastWest U.K.",
+            "href": "https://open.spotify.com/album/5qPIkrDnqxksLOFpFYqvEz",
+            "totalTracks": 10
+          },
+          "retrieved_at": "2026-11-27",
+          "identity_review": "Finite reviewed identity inference: OP-3 and Eil OP3 are the same single-sided Strictly Upfront promo, confirmed by matching printed label design/text and exact pressing descriptions. Eil explicitly connects this advance Fine Day promo to the single from Mind Fruit; contemporaneous Music Week reporting connects the early white label with the original PWL single after Kirsty's vocal was re-recorded. The printed label has no remix/edit name. Qobuz's label-delivered Mind Fruit track is It's a Fine Day, 5:30, PWL 1992, UPC 745099006563, which equals the ReccoBeats Mind Fruit album UPC. The chosen ReccoBeats full-length recording is 330533 ms, ISRC GBAHS0104705; the 218893 ms GBAHS1200477 edits and the 2024 XXIV/other remixes are separate candidates and excluded. This pressing/album/label chain supports the original full recording rather than a named remix; it is not an audio fingerprint or a measurement of the owned copy. No local duration is invented or required where this positive identity chain exists.",
+          "access": "Documented free public metadata API; no key, audio, upload or analysis request",
+          "provider_terms": "https://reccobeats.com/docs/documentation/terms-of-service",
+          "pressing_alias_review": {
+            "basis": "reviewed-pressing-alias",
+            "expected_release": {
+              "id": "de9c51ca-beb9-4555-a4a4-cfd02800b0a2",
+              "album_id": "8e457e99-d094-4153-92f6-80e688d57753",
+              "discogs_release_id": 182427,
+              "title": "Fine Day",
+              "artist": "Opus III",
+              "label": "Not On Label",
+              "catalog_number": "OP-3",
+              "source": "collection",
+              "has_vinyl": 1
+            },
+            "expected_track": {
+              "id": "dd95cba8-b864-5f47-b22b-22c6e38d0a7e",
+              "album_id": "8e457e99-d094-4153-92f6-80e688d57753",
+              "release_id": "de9c51ca-beb9-4555-a4a4-cfd02800b0a2",
+              "title": "Fine Day",
+              "artist": "Opus III",
+              "track_number": "A",
+              "duration_ms": null
+            },
+            "source_recording": {
+              "id": "6ea72a8d-4cd0-4096-972d-bc33b720d249",
+              "isrc": "GBAHS0104705",
+              "title": "It's a Fine Day",
+              "artist": "Opus III",
+              "duration_ms": 330533
+            },
+            "reasoning": "Finite reviewed identity inference: OP-3 and Eil OP3 are the same single-sided Strictly Upfront promo, confirmed by matching printed label design/text and exact pressing descriptions. Eil explicitly connects this advance Fine Day promo to the single from Mind Fruit; contemporaneous Music Week reporting connects the early white label with the original PWL single after Kirsty's vocal was re-recorded. The printed label has no remix/edit name. Qobuz's label-delivered Mind Fruit track is It's a Fine Day, 5:30, PWL 1992, UPC 745099006563, which equals the ReccoBeats Mind Fruit album UPC. The chosen ReccoBeats full-length recording is 330533 ms, ISRC GBAHS0104705; the 218893 ms GBAHS1200477 edits and the 2024 XXIV/other remixes are separate candidates and excluded. This pressing/album/label chain supports the original full recording rather than a named remix; it is not an audio fingerprint or a measurement of the owned copy. No local duration is invented or required where this positive identity chain exists.",
+            "references": {
+              "label": {
+                "url": "https://images.eil.com/large_image/OPUS%5FIII_FINE%2BDAY-6304.jpg",
+                "finding": "Visually inspected original label photo: OPUS III / FINE DAY / STRICTLY UPFRONT COPY, no named remix or edit. Same label text/design in the independently inspected OP-3 auction photo."
+              },
+              "pressing": {
+                "url": "https://eil.com/shop/moreinfo.asp?catalogid=6304",
+                "finding": "Exact single-sided 1992 UK advance promo, catalog OP3; description explicitly identifies it as the single release from Mind Fruit. OP3 versus OP-3 is a finite reviewed spelling confirmed by the shared Strictly Upfront label."
+              },
+              "history": {
+                "url": "https://worldradiohistory.com/UK/Music-Week/1992/MW-1992-02-15.pdf",
+                "finding": "Andy Beevers, Music Week 15 Feb 1992, RM Update p.3 / printed p.17: re-recorded Kirsty vocal, early white-label success, then PWL release. Read search-indexed primary article excerpt; direct web PDF fetch returned 403 and was not bypassed. No OP-3 catalog or exact duration appears in this article."
+              },
+              "digital": {
+                "url": "https://www.qobuz.com/us-en/album/mind-fruit-opus-iii/0745099006563",
+                "finding": "Label-delivered 1992 Mind Fruit original track 1: It's a Fine Day, 5:30, PWL International; catalog UPC matches the selected ReccoBeats recording's Mind Fruit album."
+              }
+            }
+          },
+          "corroboration": [
+            {
+              "provider": "GetSongBPM",
+              "url": "https://getsongbpm.com/song/it-s-a-fine-day/KO3Dx",
+              "album_url": "https://getsongbpm.com/album/mind-fruit/L2OW",
+              "title": "It's a Fine Day",
+              "artist": "Opus III",
+              "album": "Mind Fruit",
+              "duration_ms": 328000,
+              "bpm": 125,
+              "access": "Public indexed CC BY metadata; no authenticated API/direct shell request",
+              "note": "Agrees to rounding with ReccoBeats. Independence of their underlying estimates is not established; this does not verify a beat grid."
+            },
+            {
+              "url": "https://www.popsike.com/OPUS-III-Fine-Day-UK-1track-promo-12-1992-NR-MINT/384684582259.html",
+              "image_url": "https://www.popsike.pics/pix/20220117/384684582259.jpg",
+              "finding": "OP-3, UK 1-track black-label 45rpm promo, single A1 Fine Day, 1992 seller date; original label photo visually inspected."
+            },
+            {
+              "url": "https://www.chartsurfer.de/artist/opus-iii/it-s-a-fine-day-song_fffuc.html",
+              "finding": "Places OP-3 single-sided A Fine Day within It's A Fine Day pressing discography; lists 1991 versus seller 1992. Date discrepancy retained, no date changed."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Recording equivalence is a corroborated metadata inference; no owned audio was measured or compared.",
+    "No remix name, duration, year, label, canonical album title, ISRC or streaming ID was written to the owned track.",
+    "Raw Discogs metadata remains unavailable: one web release-page read returned 403; zero new Discogs API calls.",
+    "125.007 is the exact ReccoBeats estimated tempo returned, not a claim of measured vinyl beat-grid precision."
+  ]
+}

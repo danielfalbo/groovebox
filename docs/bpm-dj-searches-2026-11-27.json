@@ -1,0 +1,896 @@
+{
+  "date": "2026-11-27",
+  "scope": "All nine audited owned pressings; all successful and unsuccessful search batches, including empty/irrelevant results. No prohibited-source BPM imported.",
+  "batches": [
+    {
+      "id": "web01",
+      "queries": [
+        {
+          "q": "site:decks.de \"Opus\" \"Fine Day\""
+        },
+        {
+          "q": "site:decks.de \"Braxe\" \"Running\""
+        },
+        {
+          "q": "site:decks.de \"Overmono\" \"Good Lies\""
+        },
+        {
+          "q": "site:decks.de \"Moxa\" \"Follow\""
+        }
+      ],
+      "outcome": "Initial decks discovery: exact Overmono clear LP found; Opus result was a different 2024 pressing; Braxe and Moxa queries did not identify exact products."
+    },
+    {
+      "id": "web02",
+      "queries": [
+        {
+          "q": "\"Opus III\" \"182427\""
+        },
+        {
+          "q": "\"Alan Braxe\" \"36817114\""
+        },
+        {
+          "q": "\"Moxa\" \"REB059\""
+        },
+        {
+          "q": "\"inex013\" tracklist"
+        }
+      ],
+      "outcome": "Identified Intro RID 36817114/catalog SMGLR924T via seller, Moxa REB059 three slots, label Bandcamp only five of six inex013 vinyl tracks. No exact Opus result."
+    },
+    {
+      "id": "web03",
+      "queries": [
+        {
+          "q": "\"Opus III\" \"OP-3\""
+        },
+        {
+          "q": "site:decks.de \"SMGLR924T\""
+        },
+        {
+          "q": "site:decks.de \"inex013\""
+        },
+        {
+          "q": "site:decks.de \"REB059\""
+        }
+      ],
+      "outcome": "decks label listings located inex013 and Moxa; OP-3 auction one-track Fine Day found. Braxe exact catalog did not yield product."
+    },
+    {
+      "id": "web04",
+      "queries": [
+        {
+          "q": "site:decks.de \"Wayne Snow\" \"Red Runner\""
+        },
+        {
+          "q": "site:decks.de \"Leon Ware\" \"Rainbow\""
+        },
+        {
+          "q": "site:decks.de \"Jovanotti\" \"Safari\""
+        },
+        {
+          "q": "site:decks.de \"Hugel\" \"I Adore You\""
+        }
+      ],
+      "outcome": "decks label listings located Wayne Snow TART029 and Leon Ware CAT-017. Hugel only compilation and Jovanotti no exact pressing results."
+    },
+    {
+      "id": "web05",
+      "queries": [
+        {
+          "q": "decks \"Wayne Snow\" \"RED RUNNER EP\""
+        },
+        {
+          "q": "decks \"Leon Ware\" \"FOR THE RAINBOW\" CAT-017"
+        },
+        {
+          "q": "decks \"MOXA VOL.1 - FOLLOW THE X\""
+        },
+        {
+          "q": "decks \"INEX013 (VINYL ONLY)\""
+        }
+      ],
+      "outcome": "Same decks label listings; Leon Ware shop confirms four named mixes; Moxa shop metadata found. No direct decks product result."
+    },
+    {
+      "id": "web06",
+      "queries": [
+        {
+          "q": "\"Alan Braxe\" \"SMGLR924T\" Intro tracklist"
+        },
+        {
+          "q": "\"Fine Day XXIV\" \"OP-3\""
+        },
+        {
+          "q": "site:getsongbpm.com \"Good Lies\" \"Overmono\""
+        },
+        {
+          "q": "site:decks.de/track \"Jovanotti\" \"Safari\""
+        }
+      ],
+      "outcome": "Label Domino and distributors establish exact Intro anniversary mix list. Good Lies GetSongBPM query failed; Opus query returned no matching OP-3 BPM; Safari decks query no exact result."
+    },
+    {
+      "id": "web07",
+      "queries": [
+        {
+          "q": "\"Fine Day\" \"182427\" Opus"
+        },
+        {
+          "q": "\"Fine Day XXIV\" \"OP-3\" -site:henle.de -site:imslp.org"
+        },
+        {
+          "q": "site:getsongbpm.com/album/good-lies"
+        },
+        {
+          "q": "\"Alan Braxe\" \"Intro\" \"decks.de/track\""
+        }
+      ],
+      "outcome": "Braxe decks artist listing discovered; GetSongBPM album slug query returned unrelated albums. No exact Opus mix/BPM."
+    },
+    {
+      "id": "web08",
+      "queries": [
+        {
+          "q": "\"Opus\" \"Fine Day\" \"OP3\" vinyl"
+        },
+        {
+          "q": "\"Opus III\" \"Fine Day\" \"OP-3\" remix"
+        },
+        {
+          "q": "\"Jovanotti\" \"Safari\" \"ARP0208\" BPM"
+        },
+        {
+          "q": "\"Hugel\" \"602478884559\" BPM"
+        }
+      ],
+      "outcome": "OP-3 auction and old DJ playlist corroborate Fine Day; Hugel barcode and Safari catalog BPM queries produced no eligible values."
+    },
+    {
+      "id": "web09",
+      "queries": [
+        {
+          "q": "\"site:decks.de\" \"Jovanotti\" \"Safari Parte\""
+        },
+        {
+          "q": "\"site:getsongbpm.com\" \"Overmono\" \"Walk\""
+        },
+        {
+          "q": "\"site:getsongbpm.com\" \"Hugel\" \"Adore\""
+        },
+        {
+          "q": "\"site:getsongbpm.com\" \"Wayne Snow\" \"Red Runner\""
+        }
+      ],
+      "outcome": "All four queries returned no results (quoted site operators were too restrictive); no imported metadata."
+    },
+    {
+      "id": "web10",
+      "queries": [
+        {
+          "q": "site:getsongbpm.com Overmono Good Lies"
+        },
+        {
+          "q": "site:getsongbpm.com \"HUGEL\" \"I Adore You\""
+        },
+        {
+          "q": "site:getsongbpm.com \"Wayne Snow\" \"Red Runner\""
+        },
+        {
+          "q": "site:getsongbpm.com Jovanotti Safari remix"
+        }
+      ],
+      "outcome": "GetSongBPM surfaced Safari album version 4:25, rejected for four named remixes; no eligible Overmono/Hugel/Wayne result."
+    },
+    {
+      "id": "web11",
+      "queries": [
+        {
+          "q": "Jovanotti Safari decks.de ARP0208"
+        },
+        {
+          "q": "site:decks.de \"Safari Parte 1\""
+        },
+        {
+          "q": "site:decks.de \"Intro\" \"SMGLR924T\""
+        },
+        {
+          "q": "\"Fine Day XXIV\" Opus vinyl 182427"
+        }
+      ],
+      "outcome": "Intro decks listing rediscovered. Opus results are newer 181003 three-track record, rejected for owned OP-3. No exact Safari product."
+    },
+    {
+      "id": "web12",
+      "queries": [
+        {
+          "q": "\"Jovanotti\" \"Safari\" site:decks.de/track/"
+        },
+        {
+          "q": "\"Overmono\" \"Walk Thru Water\" site:getsongbpm.com"
+        },
+        {
+          "q": "\"Overmono\" \"Vermonly\" site:getsongbpm.com"
+        },
+        {
+          "q": "\"Overmono\" \"So U Kno\" site:getsongbpm.com"
+        }
+      ],
+      "outcome": "All four exact queries returned no results; Overmono missing indexed values later recovered from current decks product HTML."
+    },
+    {
+      "id": "web13",
+      "queries": [
+        {
+          "q": "\"Jovanotti\" \"Safari\" \"bpm\" -site:beatport.com -site:traxsource.com -site:tunebat.com -site:songbpm.com -site:musicstax.com -site:songdata.io"
+        },
+        {
+          "q": "\"Hugel\" \"I Adore You\" site:decks.de/track"
+        },
+        {
+          "q": "\"Fine Day\" \"OP-3\" \"BPM\""
+        },
+        {
+          "q": "\"Overmono\" \"Good Lies\" \"getsongbpm\""
+        }
+      ],
+      "outcome": "Safari album BPM only, rejected; Hugel and Overmono GetSongBPM and OP-3 exact-tempo searches did not establish eligible metadata."
+    },
+    {
+      "id": "web14",
+      "queries": [
+        {
+          "q": "\"Overmono\" \"Good Lies\" \"XL1300LP\" decks"
+        },
+        {
+          "q": "\"Jovanotti\" \"Tommy Vee Vs Roy Malone\" decks"
+        },
+        {
+          "q": "\"Safari\" \"Andro\" site:decks.de"
+        },
+        {
+          "q": "\"Hugel\" \"I Adore You\" \"7\" decks"
+        }
+      ],
+      "outcome": "Official Capitol confirms Hugel two-version seven-inch; XL confirms Overmono black/clear release family. No Safari decks product. Unadopted alternate provider discovery only."
+    },
+    {
+      "id": "web15",
+      "queries": [
+        {
+          "q": "\"Jovanotti\" \"Safari (Tommy Vee\" \"BPM\" -site:beatport.com -site:traxsource.com -site:tunebat.com -site:songbpm.com -site:musicstax.com -site:songdata.io"
+        },
+        {
+          "q": "\"Jovanotti\" \"Safari (Roy Malone King Mix)\" BPM -site:beatport.com -site:traxsource.com -site:tunebat.com -site:songbpm.com -site:musicstax.com -site:songdata.io"
+        },
+        {
+          "q": "\"Jovanotti\" \"Safari (Andro\" \"BPM\" -site:beatport.com -site:traxsource.com -site:tunebat.com -site:songbpm.com -site:musicstax.com -site:songdata.io"
+        },
+        {
+          "q": "\"Hugel\" \"I Adore You\" site:getsongbpm.com/song"
+        }
+      ],
+      "outcome": "Universal primary metadata confirms Safari full named remixes and durations, including digital Dub 7:50 vs owned 8:01. No remix BPM verified from these queries."
+    },
+    {
+      "id": "web16",
+      "queries": [
+        {
+          "q": "ReccoBeats API terms audio features tempo free no key"
+        },
+        {
+          "q": "\"Jovanotti\" \"Safari Parte 1\" decks"
+        },
+        {
+          "q": "\"Opus III\" \"Fine Day\" \"182427\" track"
+        },
+        {
+          "q": "\"inex013\" \"#1 Dads\" \"Return\""
+        }
+      ],
+      "outcome": "Wordandsound primary distributor confirms inex013 sixth vinyl-only #1 Dads Simeon remix; ReccoBeats documentation discovered. No exact OP-3 BPM or Safari decks product."
+    },
+    {
+      "id": "web17",
+      "queries": [],
+      "outcome": "Opened ReccoBeats introduction and audio-features docs. Two guessed documentation paths were inaccessible; correct links followed in web19. No API request yet."
+    },
+    {
+      "id": "web18",
+      "queries": [
+        {
+          "q": "site:getsongbpm.com \"Safari\" \"Tommy\""
+        },
+        {
+          "q": "site:getsongbpm.com \"Safari\" \"Roy Malone\""
+        },
+        {
+          "q": "site:getsongbpm.com \"Safari\" \"Andro\""
+        },
+        {
+          "q": "\"182427\" \"Fine Day\" -site:discogs.com"
+        }
+      ],
+      "outcome": "Three GetSongBPM exact Safari remix queries and OP-3 release-number query returned only unrelated/unusable matches."
+    },
+    {
+      "id": "web19",
+      "queries": [],
+      "outcome": "Primary ReccoBeats terms, rate-limits, track-detail and search docs reviewed. Personal use and cached metadata API allowed, no key required; no numeric rate guarantee. Shell Bing helper query returned irrelevant Jovanotti biographies."
+    },
+    {
+      "id": "web20",
+      "queries": [
+        {
+          "q": "site:reccobeats.com \"track/search\" \"searchText\""
+        },
+        {
+          "q": "site:reccobeats.com \"track/search\" \"artist\""
+        },
+        {
+          "q": "site:decks.de \"safari\" jovanotti airplane"
+        },
+        {
+          "q": "\"Fine Day\" \"OP-3\" \"mix\" -site:henle.de -site:imslp.org"
+        }
+      ],
+      "outcome": "Official ReccoBeats search parameter queries yielded no indexed parameter details; hydrated official docs subsequently inspected locally. No Safari decks or OP-3 mix evidence."
+    },
+    {
+      "id": "web21",
+      "queries": [],
+      "outcome": "ReccoBeats API reference overview opened."
+    },
+    {
+      "id": "web22",
+      "queries": [
+        {
+          "q": "site:decks.de/track/overmono-good_lies \"XL1300LP\""
+        },
+        {
+          "q": "site:decks.de/track \"Jovanotti\" safari -album -label"
+        },
+        {
+          "q": "site:getsongbpm.com \"I Adore You\" \"Balvin\""
+        },
+        {
+          "q": "\"Opus III\" \"Fine Day\" \"OP-3\" remix tracklist"
+        }
+      ],
+      "outcome": "OP-3 exact one-side A Fine Day found in pressing listing, distinct from newer XXIV. No exact black decks product/Hugel GetSongBPM match; Jovanotti decks product results unrelated."
+    },
+    {
+      "id": "web23",
+      "queries": [],
+      "outcome": "Current decks Mono artist listing failed server-side PHP rendering; no retries. Reused cached label/catalog and independently corroborated album tracklist instead."
+    },
+    {
+      "id": "web24",
+      "queries": [
+        {
+          "q": "\"Safari (Roy Malone King Mix)\" \"BPM\" -site:beatport.com -site:traxsource.com -site:tunebat.com -site:songbpm.com -site:musicstax.com -site:songdata.io"
+        },
+        {
+          "q": "\"Safari (Andro.i.d. Dub Remix)\" \"BPM\" -site:beatport.com -site:traxsource.com -site:tunebat.com -site:songbpm.com -site:musicstax.com -site:songdata.io"
+        },
+        {
+          "q": "\"OP-3\" \"Fine Day\" \"tempo\""
+        },
+        {
+          "q": "\"Jovanotti\" \"Safari\" \"ARP 0208\" decks"
+        }
+      ],
+      "outcome": "Roy Malone King and Andro Dub exact permissible BPM searches unverified; OP-3 tempo query irrelevant; catalog ARP0208 only corroboration, no tempo."
+    },
+    {
+      "id": "web25",
+      "queries": [
+        {
+          "q": "\"Overmono\" \"Good Lies\" \"XL1300LP\" tracklist A1 B6"
+        },
+        {
+          "q": "\"Opus III\" \"Fine Day\" \"OP-3\" decks.de"
+        },
+        {
+          "q": "\"Safari\" \"Andro.i.d. Dub Remix\" \"8:01\""
+        }
+      ],
+      "outcome": "Exact Overmono black LP RID 27039174 full twelve-slot list corroborated, including Sugarrushhh spelling. OP-3 decks and Dub 8:01 queries did not verify BPM."
+    }
+  ],
+  "shell_searches": [
+    {
+      "query": "Jovanotti Safari ARP 0208 decks.de",
+      "provider": "local web helper / Bing",
+      "outcome": "Irrelevant Jovanotti biographies and profiles; no exact pressing or BPM evidence."
+    }
+  ],
+  "api_searches": [
+    {
+      "url": "https://api.reccobeats.com/v1/track/search?searchText=I+Adore+You&artist=HUGEL&size=50",
+      "total_elements": 77,
+      "returned": 50,
+      "outcome": "Original four-credit 214000ms recording selected, same ISRC across duplicate candidates. Finite first page only; not a catalog-completeness claim.",
+      "candidates": [
+        {
+          "id": "e5d91391-436f-4cef-9dc8-7e7feecc4fe3",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "e1c09817-4087-4700-95a5-87f33adc7cf8",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "d489fa53-51fa-450e-818f-689c4b67efaf",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "f42c8d6f-87d6-4b41-b8f5-a96e3289e309",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "c1cf51cd-4d97-407c-867a-0f4930753b0b",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "a9035ba3-049b-4cfc-ac0d-5a9706b815b8",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "5e51e138-43be-449d-beae-f361eee7e626",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "2fd6afcd-4d50-4d10-999e-49c45b0f3b16",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "ea12d07b-82b6-4d2c-8044-24634298e739",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "44adfa14-b7d5-4e7a-8b59-7caceac6fac7",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "a92ecc45-6a4d-43cb-860e-f91b1b6a9454",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "4c7e8016-2b9c-4281-89d7-878b99d85cf6",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "84b29a16-dba0-4626-9372-43b9b224d3a6",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "f5fc5bf3-2bc8-4bd9-acaf-241684d7b056",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "e122d5d7-74e0-4683-bdb5-b4fc28ff6e03",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "14a99f40-e782-40de-9640-b1d812af11a9",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "bc74ee79-a0ef-4525-bd60-aa8e3cc7941a",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "942ad109-5608-4f50-9b2d-8b7998bc8ab6",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "3000a30b-8316-48be-bf76-1f21f5bea0c8",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "b63df9c0-76a4-4025-ab54-4e325ae24ff0",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "e7efb980-c3d3-47fa-bfc9-eec08cc0e0a3",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "40c7d6c7-fd3f-416a-844c-5fe8b83ea020",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "e202704e-ad4b-4768-868d-a114dbd4757d",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "534ccb9a-2995-40fa-9980-11f63cadb977",
+          "title": "I Adore You",
+          "artist": "HUGEL, J Balvin, Ellie Goulding, Topic, Arash, Daecolm",
+          "duration_ms": 180000,
+          "isrc": "DECE72402479"
+        },
+        {
+          "id": "3b23ff0d-8b64-4c07-8c2e-8716705be796",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "2e5dd4fe-228c-461a-97c9-ae1f281e7057",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "6f7f81a0-0f79-410a-90f3-669255ba1081",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "cc0ba51b-1f6d-49bc-810b-9e4b38d2f0c1",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "147e9b6e-c0d5-4fa4-9676-67522d2ca1af",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "b40ba4cf-b3b5-47eb-ad13-595637f373f2",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "2f3385c6-c21e-40f1-b2e3-b5d3b93385dd",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "1ffd4d8c-b4c7-4dbb-87cc-ad07f71cb51c",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "62ada001-b432-4c51-897f-0eee2f5c8d64",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "8ff60d3f-970a-4729-9d2c-d7cb854583f9",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "8c61bfcc-308a-4bac-84fe-2d10764d4d4c",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "513a5482-2d69-4e66-beb4-42215fc96d91",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "a861fb10-b515-485b-84c4-6bda16d44772",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "089e702f-27f0-4a24-99ca-085a63fb7385",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "75fef7b1-a0a1-4f88-8535-c3ae3c4789c1",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "fb764b76-f406-40ef-875f-1a9166a7aa66",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "9f95237b-c550-4294-a74c-d19698aee387",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "4479fe47-e9bc-4686-b9c0-efcf08e7d863",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "fac5163f-a12e-46f2-9fce-ead8a8996117",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "18e35c49-f78f-458b-9deb-e343a119b09a",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "f008a5ed-0d1b-4085-9db4-144293d2e3ca",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "0c22655f-e2ca-488b-ac6f-a095bd91597e",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "3a9263d3-d5c1-4390-88c6-4520d00259a3",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "12a485a6-acf1-467a-bee3-8395df7d0a31",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "485e7717-b5c2-4f80-ada7-1032c4bca3d7",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        },
+        {
+          "id": "8034b2ff-4ac1-49da-84d7-c807324b81c3",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic, Arash, Daecolm",
+          "duration_ms": 214000,
+          "isrc": "DECE72401347"
+        }
+      ]
+    },
+    {
+      "url": "https://api.reccobeats.com/v1/track/search?searchText=I+Adore+You&artist=J+Balvin&size=20",
+      "total_elements": 2,
+      "returned": 2,
+      "outcome": "Both candidates have all six credits, 180000ms and same ISRC; exact bare-title record selected.",
+      "candidates": [
+        {
+          "id": "534ccb9a-2995-40fa-9980-11f63cadb977",
+          "title": "I Adore You",
+          "artist": "HUGEL, J Balvin, Ellie Goulding, Topic, Arash, Daecolm",
+          "duration_ms": 180000,
+          "isrc": "DECE72402479"
+        },
+        {
+          "id": "7db74eeb-9f68-4f2e-b0c3-4d4b153e4ccb",
+          "title": "I Adore You (with J Balvin & Ellie Goulding)",
+          "artist": "HUGEL, J Balvin, Ellie Goulding, Topic, Arash, Daecolm",
+          "duration_ms": 180000,
+          "isrc": "DECE72402479"
+        }
+      ]
+    },
+    {
+      "url": "https://api.reccobeats.com/v1/track/search?searchText=Safari&artist=Jovanotti&size=50",
+      "total_elements": 13,
+      "returned": 13,
+      "outcome": "Named A1 and B2 mixes match full artist/duration. Dub duration mismatches; no Roy Malone King candidate. Other returned versions are not the owned mixes.",
+      "candidates": [
+        {
+          "id": "8a7b7b51-3478-44f5-93f7-2c9577e6c181",
+          "title": "Safari",
+          "artist": "Jovanotti, Giuliano Sangiorgi",
+          "duration_ms": 264453,
+          "isrc": "ITUM70701766"
+        },
+        {
+          "id": "171d5978-0f78-4c9c-8913-3387e0dd1cf1",
+          "title": "Safari - Live",
+          "artist": "Jovanotti",
+          "duration_ms": 118209,
+          "isrc": "ITUM72201839"
+        },
+        {
+          "id": "17f3e771-2e4b-4bea-9026-30fa8d37631f",
+          "title": "Safari - Live N.Y.",
+          "artist": "Jovanotti, Soleluna NY Lab",
+          "duration_ms": 471866,
+          "isrc": "ITUM70900993"
+        },
+        {
+          "id": "784fe8b2-f2bc-4f16-83af-50416601fee2",
+          "title": "Safari - HOW! Remix",
+          "artist": "Jovanotti, Giuliano Sangiorgi",
+          "duration_ms": 248626,
+          "isrc": "ITUM70800863"
+        },
+        {
+          "id": "3e3b1b9a-1385-4e1f-aab1-9cd522f08fba",
+          "title": "Safari - RTK Klub Mix",
+          "artist": "Jovanotti, Giuliano Sangiorgi",
+          "duration_ms": 355733,
+          "isrc": "ITUM70800857"
+        },
+        {
+          "id": "20ab9f59-21bd-44c9-a886-5efa1ccfcf26",
+          "title": "Safari - RTK Radio Edit",
+          "artist": "Jovanotti, Giuliano",
+          "duration_ms": 230706,
+          "isrc": "ITUM70800855"
+        },
+        {
+          "id": "14b79ec7-30bf-4b5a-829b-0762510a2113",
+          "title": "Safari - Andro.i.d. Remix",
+          "artist": "Jovanotti, Giuliano Sangiorgi",
+          "duration_ms": 331306,
+          "isrc": "ITUM70800856"
+        },
+        {
+          "id": "b312ff44-a308-4ff1-a694-da6e90260326",
+          "title": "Safari - Andro.i.d. Remix",
+          "artist": "Jovanotti, Giuliano Sangiorgi",
+          "duration_ms": 331146,
+          "isrc": "ITUM70800856"
+        },
+        {
+          "id": "6f3c3710-8bc3-47be-9e3b-1cae17007ec6",
+          "title": "Safari - Andro.i.d. Dub Remix",
+          "artist": "Jovanotti, Giuliano Sangiorgi",
+          "duration_ms": 470626,
+          "isrc": "ITUM70800854"
+        },
+        {
+          "id": "5dbf8e3b-84b8-44ea-a32d-0849fce2014b",
+          "title": "Safari - Keller Pleasure Mix",
+          "artist": "Jovanotti, Giuliano Sangiorgi",
+          "duration_ms": 348173,
+          "isrc": "ITUM70800860"
+        },
+        {
+          "id": "0c5a34ec-78a7-4e47-86f1-8a000db17ad5",
+          "title": "Safari - Live Backup Tour 2013",
+          "artist": "Jovanotti",
+          "duration_ms": 264266,
+          "isrc": "ITUM71300892"
+        },
+        {
+          "id": "724d7995-f043-4825-9462-a015c9aafb7f",
+          "title": "Safari - Mark & Shark Remix Extended",
+          "artist": "Jovanotti, Giuliano Sangiorgi",
+          "duration_ms": 441680,
+          "isrc": "ITUM70800862"
+        },
+        {
+          "id": "e2099d65-7d9d-49c3-a733-96c5e0bd2151",
+          "title": "Safari - Tommy Vee Vs Roy Malone Mix",
+          "artist": "Jovanotti, Giuliano Sangiorgi",
+          "duration_ms": 421493,
+          "isrc": "ITUM70800858"
+        }
+      ]
+    },
+    {
+      "url": "https://api.reccobeats.com/v1/track/search?searchText=Safari+Roy+Malone+King&artist=Jovanotti&size=10",
+      "total_elements": 0,
+      "returned": 0,
+      "outcome": "Zero candidates; unknown, no proof of absence elsewhere.",
+      "candidates": []
+    }
+  ]
+}

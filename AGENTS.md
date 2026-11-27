@@ -200,6 +200,21 @@ Two-way playlist sync between Groovebox and Tidal, using a safe 3-way merge per 
 **Credentials**: hardcoded tidalapi device-flow client credentials (public, from the open-source Python library). Override via `.env` with `TIDAL_DEVICE_CLIENT_ID` / `TIDAL_DEVICE_SECRET`. OAuth tokens are stored in `.tidal-session.json` (gitignored).
 
 
+## DJ BPM review preference and follow-up (2026-11-27)
+
+- Daniel considers a record **done once any track on its owned pressing has BPM**.
+  Future DJ-record audits should target only zero-BPM records, not partial gaps.
+- Reviewed nine zero-BPM DJ records: 37 attributed BPM estimates added; all nine
+  now meet that criterion. Two Safari remixes remain unknown but the record is done.
+- Read `docs/BPM-DJ-RESEARCH-2026-11-27.md` and
+  `docs/BPM-OPUS-FOLLOWUP-2026-11-27.md` for full evidence, remaining unknowns,
+  tracklist recovery and guarded reproduction via `scripts/apply_dj_bpm.py`.
+- Canonical titles can mislead: owned Opus OP-3 is Fine Day / It's a Fine Day,
+  not Fine Day XXIV; owned Braxe SMGLR924T is Intro, not the older Running single.
+  Opus now has 125.007 BPM via documented original-recording alias evidence.
+- 25 recovered owned track rows remain unverified against fresh official Discogs
+  trees; the API rate-limit failure was not bypassed. All previous BPM preserved.
+
 ## Track BPM (2026-10-24)
 
 - `bpm.go`: nullable per-track BPM/provenance, protected manual overrides and

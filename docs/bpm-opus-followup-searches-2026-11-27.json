@@ -1,0 +1,197 @@
+{
+  "scope": "Only owned Opus III release 182427 / OP-3 / A",
+  "date": "2026-11-27",
+  "method": "Built-in web search, not shell web/Bing. Finite metadata/reference page reads and original label photo inspection; no audio.",
+  "batches": [
+    {
+      "id": "initial",
+      "queries": [
+        "\"Opus III\" \"OP-3\" \"Fine Day\"",
+        "\"Opus III\" \"Fine Day\" site:decks.de",
+        "\"Opus III\" \"Fine Day\" site:getsongbpm.com"
+      ],
+      "outcome": "GetSongBPM original Mind Fruit track found at 125 BPM / 5:28; OP-3 seller and pressing discography found. No exact OP-3 decks value."
+    },
+    {
+      "id": "pressing_aliases",
+      "queries": [
+        "\"Opus\" \"182427\" \"Fine\"",
+        "\"Opus 3\" \"Fine Day\" \"OP\"",
+        "\"Opus III\" \"Fine Day\" \"one-sided\"",
+        "\"Opus III\" \"OP-3\" mix"
+      ],
+      "outcome": "One-sided promo mentioned in Last.fm context, but no primary full-mix proof. General Opus 3 noise excluded."
+    },
+    {
+      "id": "identity_policy",
+      "queries": [
+        "\"Opus III\" \"OP-3\"",
+        "\"Opus III\" \"Fine Day\" \"182427\"",
+        "\"Opus III\" \"Fine Day\" promo original mix 1992 label"
+      ],
+      "outcome": "Original single/album label-delivered sources and artist's 2024 remake surfaced; those recordings kept distinct. ReccoBeats search/terms opened."
+    },
+    {
+      "id": "promo_search",
+      "queries": [
+        "\"fine day\" \"OP-3\" -site:popsike.com -site:henle.de",
+        "\"fine day\" \"182427\"",
+        "\"Opus 3\" \"It's a Fine Day\" original promo",
+        "\"Opus III\" \"fine day\" \"black label\""
+      ],
+      "outcome": "Old Skool Anthems seller connects one-sided Fine Day promo to original song context. This alone does not establish a full mix."
+    },
+    {
+      "id": "pressing_pages",
+      "queries": [
+        "\"Fine Day\" \"OP 3\" promo",
+        "\"Opus III\" \"fine day\" \"one sided\" original",
+        "\"Opus III\" \"fine day\" site:pwl.com"
+      ],
+      "outcome": "Chartsurfer exact OP-3 side A corroborated. Discogs web 403, Popsike web cache miss; no Discogs retry/API call."
+    },
+    {
+      "id": "op3_shops",
+      "queries": [
+        "\"Opus III\" \"Fine Day\" \"OP3\"",
+        "\"Opus III\" \"Fine Day\" promo site:eil.com",
+        "\"Opus III\" \"Fine Day\" promo site:991.com",
+        "\"Opus III\" \"Fine Day\" site:decks.de/track/"
+      ],
+      "outcome": "Eil discography discovered; its initial excerpt mostly displayed other formats. DMC Steve Anderson mix and later Kirsty release are different catalogs and excluded."
+    },
+    {
+      "id": "op3_labels",
+      "queries": [
+        "\"OP-3\" \"Opus\" \"mix\"",
+        "\"OP3\" \"Fine Day\"",
+        "\"Fine Day\" \"one-sided\" promo original",
+        "\"Opus III\" \"Fine Day\" label promo original OP"
+      ],
+      "outcome": "No exact catalog mix descriptor. Image query 'Opus III Fine Day OP-3 promo label' mostly returned standard PWL flower sleeves; these were not used as OP-3 photos."
+    },
+    {
+      "id": "promo_broader",
+      "queries": [
+        "Opus III Fine Day OP-3 original promo mix 1991",
+        "\"Fine Day\" \"OP-3\" original",
+        "\"Opus\" \"Fine Day\" \"black\" \"promo\" -site:worldradiohistory.com -site:popsike.com -site:henle.de",
+        "\"Opus 3\" \"Its A Fine Day\" promo"
+      ],
+      "outcome": "Contemporary Music Week 15 Feb 1992 primary article found: re-recorded Kirsty vocal, white-label response, subsequent PWL release."
+    },
+    {
+      "id": "contemporary",
+      "queries": [
+        "Opus Fine Day OP-3 vinyl single sided original 182427 -site:worldradiohistory.com",
+        "\"Opus III\" \"Fine Day\" \"OP-3\" -site:popsike.com -site:chartsurfer.de",
+        "\"Opus III\" \"Fine Day\" \"OP 3\" -site:worldradiohistory.com",
+        "\"Opus 3\" \"Fine Day\" site:decks.de"
+      ],
+      "outcome": "Exact promo seller retained; newer 181003 product and original standard PWL records distinguished. Direct Music Week web PDF read returned 403; indexed primary article text retained."
+    },
+    {
+      "id": "label_original",
+      "queries": [
+        "\"Opus III\" \"Fine Day\" \"OP-3\" site:discogs.com",
+        "\"ReccoBeats\" \"track/search\" \"searchText\"",
+        "\"Opus III\" \"Fine Day\" \"white label\" 1991 original mix",
+        "\"Opus III\" \"Fine Day\" site:warnerrecords.com OR site:rhino.com OR site:pwl.com"
+      ],
+      "outcome": "Full Music Week indexed excerpt supplies original white-label history. No Discogs exact-page evidence or primary label OP-3 catalog declaration found."
+    },
+    {
+      "id": "mix_check",
+      "queries": [
+        "\"Opus III\" \"Fine Day\" \"promo\" \"original version\"",
+        "\"Opus III\" \"OP-3\" -site:popsike.com -site:chartsurfer.de -site:henle.de",
+        "\"Opus III\" \"Fine Day\" \"black label\" \"mix\"",
+        "\"Opus III\" \"Fine Day\" \"white label\" \"5:30\""
+      ],
+      "outcome": "No named OP-3 mix found. Actual OP-3 auction HTML yielded original label-photo URLs, inspected separately."
+    },
+    {
+      "id": "original_vs_edit",
+      "queries": [
+        "\"Opus III\" \"It's a Fine Day\" site:decks.de BPM",
+        "\"Opus 3\" \"Its a Fine Day\" site:getsongbpm.com",
+        "\"Opus III\" \"fine day\" \"promo\" \"full\" OP"
+      ],
+      "outcome": "Decisive Eil excerpt: OP3 single-sided Strictly Upfront advance promo explicitly for the single release from Mind Fruit. Qobuz original album metadata opened."
+    },
+    {
+      "id": "strictly_upfront",
+      "queries": [
+        "\"Opus III\" \"Fine Day\" \"Strictly Upfront\"",
+        "site:getsongbpm.com/about \"Creative Commons\"",
+        "\"Opus III\" \"Its a fine day\" site:decks.de/track -XXIV -181"
+      ],
+      "outcome": "Eil exact product link recovered from its HTML (catalogid=6304). decks compilation CLS0003122 is not an exact OP-3 tempo source. GetSongBPM policy search mostly irrelevant; no direct shell access/keyed API used."
+    },
+    {
+      "id": "last_identity",
+      "queries": [
+        "\"Opus III\" \"Fine Day\" \"6304\"",
+        "\"Opus III\" \"Fine Day\" \"Strictly Upfront\" original mix",
+        "\"Opus III\" \"It’s a Fine Day\" site:getsongbpm.com",
+        "\"Opus 3\" \"Fine Day\" \"OP3\""
+      ],
+      "outcome": "No contrary named OP-3 mix found; corroboration remained exact Eil pressing/label, original history, original Mind Fruit recording. Negative queries do not prove absence of other metadata."
+    }
+  ],
+  "additional_api_discovery_query": "\"ReccoBeats\" API search documentation",
+  "page_access": [
+    {
+      "url": "https://www.discogs.com/release/182427-Opus-III-Fine-Day",
+      "outcome": "web 403; stopped, no API request"
+    },
+    {
+      "url": "https://worldradiohistory.com/UK/Music-Week/1992/MW-1992-02-15.pdf",
+      "outcome": "Primary article indexed text read; direct web open 403, no bypass"
+    },
+    {
+      "url": "https://eil.com/shop/moreinfo.asp?catalogid=6304",
+      "outcome": "Web cache miss; ordinary public HTML fetched successfully with urllib timeout=20; metadata and original label photo inspected"
+    },
+    {
+      "url": "https://www.popsike.com/OPUS-III-Fine-Day-UK-1track-promo-12-1992-NR-MINT/384684582259.html",
+      "outcome": "Web cache miss; ordinary public HTML fetched successfully with urllib timeout=15; two original label/record photos inspected"
+    },
+    {
+      "url": "https://getsongbpm.com/song/it-s-a-fine-day/KO3Dx",
+      "outcome": "Public indexed song and album metadata accessible through web; 125 BPM full album track; no shell direct fetch or authenticated API"
+    },
+    {
+      "url": "https://getsongbpm.com/about",
+      "outcome": "Web policy read timed out; previous CC BY provider evidence retained, indexed song footer links Creative Commons; no retry or GetSongBPM import"
+    },
+    {
+      "url": "https://www.qobuz.com/us-en/album/mind-fruit-opus-iii/0745099006563",
+      "outcome": "Label-delivered original metadata confirms 5:30, PWL 1992 and same UPC as selected ReccoBeats Mind Fruit album"
+    },
+    {
+      "url": "https://music.apple.com/us/album/its-a-fine-day-ep/1895002339",
+      "outcome": "1992 Warner EP identity confirmed; web text omitted track list, no duration inferred from this page"
+    }
+  ],
+  "api_requests": [
+    {
+      "url": "https://api.reccobeats.com/v1/track/search?searchText=Fine+Day&artist=Opus+III&size=50",
+      "returned": 26,
+      "total_elements": 26,
+      "total_pages": 1,
+      "outcome": "Selected 330533 ms GBAHS0104705 original; 218893 ms GBAHS1200477 edits and modern/remixed/mashup entries excluded. No pagination needed."
+    },
+    {
+      "url": "https://api.reccobeats.com/v1/track/6ea72a8d-4cd0-4096-972d-bc33b720d249/audio-features",
+      "outcome": "200; exact tempo 125.007, matching recording ID and ISRC. A subsequent web-tool open could not access API; no alternate provider endpoint used."
+    },
+    {
+      "url": "https://api.reccobeats.com/v1/track/6ea72a8d-4cd0-4096-972d-bc33b720d249/album",
+      "outcome": "200; includes Mind Fruit, 1992, EastWest U.K., UPC 745099006563, matching label-delivered Qobuz album"
+    }
+  ],
+  "cache": ".bpm-cache/opus-followup-2026-11-27/",
+  "raw_web_response_batches": ".bpm-cache/opus-followup-2026-11-27/web-results.json",
+  "excluded_access": "No restricted Beatport/Tunebat/SongBPM/etc metadata import, direct request, indexed-snippet workaround or mirror. No Discogs API, MusicBrainz/AcousticBrainz retry, audio, previews, analysis, uploads or credentials."
+}
