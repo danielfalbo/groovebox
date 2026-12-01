@@ -1,0 +1,351 @@
+
+  <div class="app-layout">
+    <!-- Blueprint Navbar Header -->
+    <nav class="bp5-navbar bp5-dark navbar-custom">
+      <div class="bp5-navbar-group bp5-align-left">
+        <button class="bp5-button bp5-minimal bp5-icon-menu sidebar-toggle-btn" id="sidebar-toggle-btn" aria-label="Toggle navigation" aria-expanded="false" data-gb-click="44" title="Toggle Playlists Sidebar"></button>
+        <div class="bp5-navbar-heading brand-title" data-gb-click="45" style="cursor: pointer;" title="Go home">
+          <svg class="custom-navbar-logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9.5"></circle>
+            <circle cx="12" cy="12" r="7" stroke-dasharray="2 2" opacity="0.6"></circle>
+            <circle cx="12" cy="12" r="3.2" fill="#2b95d6"></circle>
+            <circle cx="12" cy="12" r="1" fill="#111418"></circle>
+          </svg>
+          Groovebox
+        </div>
+      </div>
+
+      <div class="bp5-navbar-group bp5-align-right search-container">
+        <button class="bp5-button bp5-intent-primary bp5-small bp5-icon-plus" data-gb-click="46">Add Song</button>
+        <div class="bp5-input-group bp5-round">
+          <span class="bp5-icon bp5-icon-search"></span>
+          <input type="text" class="bp5-input" id="search-input" placeholder="Search tracks, artists, albums..." data-gb-input="47" />
+        </div>
+        <div class="sync-banner-wrap" id="sync-banner-wrap" style="display: none;">
+          <div class="sync-spinner bp5-spinner bp5-small bp5-intent-primary"><div class="bp5-spinner-head"></div></div>
+          <span class="sync-status-text" id="sync-status-text">Syncing Discogs...</span>
+        </div>
+        <div class="settings-menu-wrap">
+          <button class="bp5-button bp5-minimal bp5-icon-cog settings-gear-btn" id="settings-gear-btn" aria-label="Settings and sync" data-gb-click="48" title="Settings & Sync"></button>
+          <div class="bp5-menu bp5-elevation-2 settings-dropdown-menu" id="settings-dropdown-menu" style="display: none;">
+            <a class="bp5-menu-item bp5-icon-refresh" id="discogs-sync-btn" data-gb-click="49">Sync Discogs (Collection & Wantlist)</a>
+            <div class="sync-last-time" id="sync-last-time">Never synced Discogs</div>
+            <div class="bp5-menu-divider"></div>
+            <a class="bp5-menu-item bp5-icon-synchronize" id="tidal-sync-btn" data-gb-click="50">Sync Tidal (Two-Way Playlists)</a>
+            <div class="sync-last-time" id="tidal-sync-last-time">Never synced Tidal</div>
+            <div class="bp5-menu-divider"></div>
+            <a class="bp5-menu-item bp5-icon-clean" id="dedupe-albums-btn" data-gb-click="51">Merge Duplicate Albums</a>
+            <div class="sync-last-time" id="dedupe-last-time">Never merged duplicates</div>
+            <div class="bp5-menu-divider"></div>
+            <a class="bp5-menu-item bp5-icon-refresh" id="local-sync-btn" data-gb-click="52">Sync Local Library</a>
+            <div class="sync-last-time" id="local-sync-last-time">Never synced local library</div>
+            <div class="bp5-menu-divider"></div>
+            <a class="bp5-menu-item bp5-icon-volume-up" data-gb-click="53">Stop Playback</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- App Body: Sidebar + Main Area -->
+    <div class="app-body">
+      <!-- Mobile sidebar backdrop (hidden on desktop) -->
+      <div class="sidebar-backdrop hidden" id="sidebar-backdrop" data-gb-click="54" title="Close sidebar"></div>
+      <!-- Sidebar -->
+      <aside class="sidebar-panel" id="sidebar-panel">
+        <div class="sidebar-header">
+          <h5 class="bp5-heading text-muted">LIBRARY</h5>
+        </div>
+        <div class="bp5-menu library-menu">
+          <a class="bp5-menu-item nav-item-btn" id="nav-all-songs" data-gb-click="55">
+            <span class="bp5-icon-standard bp5-icon-music"></span>
+            <span class="nav-item-text">All Songs</span>
+          </a>
+          <a class="bp5-menu-item nav-item-btn" id="nav-artists" data-gb-click="56">
+            <span class="bp5-icon-standard bp5-icon-user"></span>
+            <span class="nav-item-text">Artists</span>
+          </a>
+          <a class="bp5-menu-item nav-item-btn" id="nav-albums" data-gb-click="57">
+            <svg class="custom-sidebar-icon vinyl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9.5"></circle>
+              <circle cx="12" cy="12" r="7" stroke-dasharray="2 2" opacity="0.6"></circle>
+              <circle cx="12" cy="12" r="3.2" fill="currentColor"></circle>
+              <circle cx="12" cy="12" r="1" fill="#181d24"></circle>
+            </svg>
+            <span class="nav-item-text">Albums</span>
+          </a>
+          <a class="bp5-menu-item nav-item-btn" id="nav-local" data-gb-click="58">
+            <span class="bp5-icon-standard bp5-icon-folder-open"></span>
+            <span class="nav-item-text">Local Library</span>
+          </a>
+        </div>
+        <div class="sidebar-divider"></div>
+        <div class="sidebar-header">
+          <h5 class="bp5-heading text-muted">PLAYLISTS</h5>
+          <div class="sidebar-header-actions">
+            <button class="bp5-button bp5-minimal bp5-small bp5-icon-plus" data-gb-click="59" title="Create New Playlist"></button>
+            <div class="bp5-select bp5-minimal bp5-small">
+              <select id="playlist-sort-select" data-gb-change="60" title="Sort Playlists">
+                <option value="name_asc">Name (A-Z)</option>
+                <option value="name_desc">Name (Z-A)</option>
+                <option value="date_desc" selected>Newest First</option>
+                <option value="date_asc">Oldest First</option>
+              </select>
+            </div>
+            <button class="bp5-button bp5-minimal bp5-small bp5-icon-double-chevron-left collapse-btn" data-gb-click="61" title="Collapse sidebar"></button>
+          </div>
+        </div>
+        <div class="bp5-menu playlist-menu" id="sidebar-playlists">
+          <!-- Dynamically populated -->
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-panel">
+        <!-- Section Local Filter Search Bar & Segmented Pills -->
+        <div class="section-filter-wrap" id="section-filter-wrap" style="display: none;">
+          <div class="section-filter-inner">
+            <!-- Segmented Filter Pills (Visible when in Albums View) -->
+            <div class="bp5-button-group bp5-large album-filter-pills" id="album-filter-pills" style="display: none;">
+              <button class="bp5-button" id="pill-all" data-gb-click="62">
+                All Albums <span class="bp5-tag bp5-round bp5-minimal count-tag" id="count-all">-</span>
+              </button>
+              <button class="bp5-button bp5-active" id="pill-collection" data-gb-click="63">
+                📀 Collection <span class="bp5-tag bp5-round bp5-intent-warning count-tag" id="count-collection">-</span>
+              </button>
+              <button class="bp5-button" id="pill-wantlist" data-gb-click="64">
+                🎯 Wantlist <span class="bp5-tag bp5-round bp5-intent-primary count-tag" id="count-wantlist">-</span>
+              </button>
+            </div>
+
+            <div class="bp5-input-group bp5-round full-width-filter">
+              <span class="bp5-icon bp5-icon-filter"></span>
+              <input type="text" class="bp5-input" id="section-filter-input" placeholder="Filter current view..." data-gb-input="65" />
+            </div>
+          </div>
+        </div>
+
+        <div id="tempo-filter" class="tempo-filter" hidden>
+          <div class="tempo-presets album-filter-pills" role="group" aria-label="Track BPM">
+            <button type="button" class="bp5-button" data-tempo="all" aria-pressed="true" data-gb-click="66">All tempos</button>
+            <button type="button" class="bp5-button" data-tempo="slow" aria-pressed="false" data-gb-click="67">&lt;100</button>
+            <button type="button" class="bp5-button" data-tempo="100" aria-pressed="false" title="100 to under 110 BPM" data-gb-click="68">100–109</button>
+            <button type="button" class="bp5-button" data-tempo="110" aria-pressed="false" title="110 to under 120 BPM" data-gb-click="69">110–119</button>
+            <button type="button" class="bp5-button" data-tempo="120" aria-pressed="false" title="120 to under 130 BPM" data-gb-click="70">120–129</button>
+            <button type="button" class="bp5-button" data-tempo="130" aria-pressed="false" title="130 to under 140 BPM" data-gb-click="71">130–139</button>
+            <button type="button" class="bp5-button" data-tempo="fast" aria-pressed="false" data-gb-click="72">140+</button>
+            <button type="button" class="bp5-button" data-tempo="custom" aria-pressed="false" aria-expanded="false" aria-controls="tempo-custom" data-gb-click="73">Custom</button>
+          </div>
+          <label class="tempo-vinyl"><input id="bpm-vinyl" type="checkbox" data-gb-change="74"> Vinyl only</label>
+          <form id="tempo-custom" hidden data-gb-submit="75">
+            <label for="bpm_min">BPM from <input id="bpm_min" name="bpm_min" type="number" data-gb-input="76" min="20" max="400" step="any" placeholder="Any" class="bp5-input"></label>
+            <label for="bpm_max">to <input id="bpm_max" name="bpm_max" type="number" data-gb-input="77" min="20" max="400" step="any" placeholder="Any" class="bp5-input"></label>
+            <button class="bp5-button" type="submit">Apply</button>
+          </form>
+          <div id="tempo-status" class="bp5-text-muted" role="status"></div>
+        </div>
+
+        <!-- Local Library Views -->
+        <div class="local-container" id="local-container" style="display: none;">
+          <!-- dynamically rendered -->
+        </div>
+
+        <!-- Dedicated Album Detail Page View -->
+        <div class="album-detail-view" id="album-detail-container" style="display: none;">
+          <!-- Dynamically rendered -->
+        </div>
+
+        <!-- Dedicated Artist Detail Page View -->
+        <div class="artist-detail-view" id="artist-detail-container" style="display: none;">
+          <!-- Dynamically rendered -->
+        </div>
+
+        <!-- Grid View Container (for Artists & Albums) -->
+        <div class="grid-container" id="grid-container" style="display: none;">
+          <!-- Dynamically populated cards -->
+        </div>
+
+        <!-- Blueprint HTML Table (for Track Lists) -->
+        <div class="table-container bp5-card bp5-elevation-1" id="table-container">
+          <table class="bp5-html-table bp5-html-table-striped bp5-interactive bp5-compact full-width-table track-table">
+            <thead>
+              <tr>
+                <th style="width: 50px;">#</th>
+                <th>Track / Artist</th>
+                <th>Album</th>
+                <th style="width: 100px;">Duration</th>
+                <th style="width: 140px; text-align: right;">Action</th>
+              </tr>
+            </thead>
+            <tbody id="tracklist-body">
+              <!-- Tracks rendered here -->
+            </tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Modal: Create / Edit Playlist -->
+  <div class="bp5-dialog-container modal-backdrop" id="playlist-modal" style="display: none;">
+    <div class="bp5-dialog custom-dialog">
+      <div class="bp5-dialog-header">
+        <h4 class="bp5-heading" id="playlist-modal-title">Create New Playlist</h4>
+        <button class="bp5-button bp5-minimal bp5-icon-cross" aria-label="Close dialog" data-gb-click="78"></button>
+      </div>
+      <div class="bp5-dialog-body">
+        <div class="bp5-form-group">
+          <label class="bp5-label" for="playlist-name-input">Playlist Name <span class="bp5-text-muted">*</span></label>
+          <input class="bp5-input bp5-fill" id="playlist-name-input" type="text" placeholder="e.g. Late Night Jazz & Beats" />
+        </div>
+        <div class="bp5-form-group">
+          <label class="bp5-label" for="playlist-desc-input">Description</label>
+          <textarea class="bp5-input bp5-fill" id="playlist-desc-input" rows="3" placeholder="Optional notes or mood description..."></textarea>
+        </div>
+      </div>
+      <div class="bp5-dialog-footer">
+        <div class="bp5-dialog-footer-actions">
+          <button class="bp5-button bp5-minimal" data-gb-click="79">Cancel</button>
+          <button class="bp5-button bp5-intent-primary" id="playlist-modal-submit-btn" data-gb-click="80">Save Playlist</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Add Track to Playlist -->
+  <div class="bp5-dialog-container modal-backdrop" id="add-to-playlist-modal" style="display: none;">
+    <div class="bp5-dialog custom-dialog">
+      <div class="bp5-dialog-header">
+        <h4 class="bp5-heading">Add Track to Playlist</h4>
+        <button class="bp5-button bp5-minimal bp5-icon-cross" aria-label="Close dialog" data-gb-click="81"></button>
+      </div>
+      <div class="bp5-dialog-body">
+        <p class="bp5-text-muted" id="add-to-playlist-track-info" style="font-size: 13px; margin-bottom: 12px;"></p>
+        <div class="bp5-menu playlist-select-list" id="add-to-playlist-list">
+          <!-- Dynamically populated -->
+        </div>
+      </div>
+      <div class="bp5-dialog-footer">
+        <div class="bp5-dialog-footer-actions">
+          <button class="bp5-button bp5-minimal" data-gb-click="82">Cancel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Add Songs to Current Playlist (via search) -->
+  <div class="bp5-dialog-container modal-backdrop" id="add-songs-modal" style="display: none;">
+    <div class="bp5-dialog custom-dialog add-songs-dialog">
+      <div class="bp5-dialog-header">
+        <h4 class="bp5-heading" id="add-songs-modal-title">Add Songs</h4>
+        <button class="bp5-button bp5-minimal bp5-icon-cross" aria-label="Close dialog" data-gb-click="83"></button>
+      </div>
+      <div class="bp5-dialog-body">
+        <div class="add-songs-tabs" role="tablist">
+          <button type="button" class="add-songs-tab" id="add-songs-tab-search" aria-selected="true" data-gb-click="84">🔍 Search</button>
+          <button type="button" class="add-songs-tab" id="add-songs-tab-records" aria-selected="false" data-gb-click="85">💿 My Records</button>
+        </div>
+        <div id="add-songs-mode-search">
+          <div class="bp5-input-group bp5-round" style="margin-bottom: 12px;">
+            <span class="bp5-icon bp5-icon-search"></span>
+            <input type="text" class="bp5-input" id="add-songs-search-input" placeholder="Search songs to add..." autocomplete="off" data-gb-input="86" />
+          </div>
+          <div class="playlist-select-list add-songs-results" id="add-songs-results">
+            <div class="bp5-text-muted" style="padding: 14px; text-align: center;">Type to search your library...</div>
+          </div>
+        </div>
+        <div id="add-songs-mode-records" style="display: none;">
+          <div class="bp5-input-group bp5-round" style="margin-bottom: 12px;">
+            <span class="bp5-icon bp5-icon-search"></span>
+            <input type="text" class="bp5-input" id="records-search-input" placeholder="Filter records..." autocomplete="off" data-gb-input="87" />
+          </div>
+          <div class="playlist-select-list add-songs-results" id="records-results">
+            <div class="bp5-text-muted" style="padding: 14px; text-align: center;">Loading records...</div>
+          </div>
+          <p class="bp5-text-muted" id="records-hint" style="margin: 10px 0 0; font-size: 12px;">Tracks within each record are ordered by BPM (lowest first, unknown last) to help you shape a DJ set. Click a track to add it, top-to-bottom for an energy ramp.</p>
+        </div>
+      </div>
+      <div class="bp5-dialog-footer">
+        <div class="bp5-dialog-footer-actions">
+          <span class="bp5-text-muted" id="add-songs-count" style="margin-right: auto; font-size: 12px;"></span>
+          <button class="bp5-button bp5-intent-primary" data-gb-click="88">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Add Track to Library -->
+  <div class="bp5-dialog-container modal-backdrop" id="add-track-modal" style="display: none;">
+    <div class="bp5-dialog custom-dialog">
+      <div class="bp5-dialog-header">
+        <h4 class="bp5-heading">Add Song to Library</h4>
+        <button class="bp5-button bp5-minimal bp5-icon-cross" aria-label="Close dialog" data-gb-click="89"></button>
+      </div>
+      <div class="bp5-dialog-body">
+        <div class="bp5-form-group" style="position: relative;">
+          <label class="bp5-label" for="track-title-input">Song Title <span class="bp5-text-muted">*</span></label>
+          <input class="bp5-input bp5-fill" id="track-title-input" type="text" placeholder="e.g. Midnight City" autocomplete="off" data-gb-input="90" />
+          <div class="autocomplete-dropdown" id="track-title-suggestions" style="display: none;"></div>
+        </div>
+        <div class="bp5-form-group">
+          <label class="bp5-label" for="track-artist-input">Artist Name</label>
+          <input class="bp5-input bp5-fill" id="track-artist-input" type="text" placeholder="e.g. M83" />
+        </div>
+        <div class="bp5-form-group">
+          <label class="bp5-label" for="track-album-input">Album Name</label>
+          <input class="bp5-input bp5-fill" id="track-album-input" type="text" placeholder="e.g. Hurry Up, We're Dreaming" />
+        </div>
+        <input type="hidden" id="track-cover-input" value="" />
+        <div class="form-row" style="display: flex; gap: 12px;">
+          <div class="bp5-form-group" style="flex: 1;">
+            <label class="bp5-label" for="track-duration-input">Duration (mm:ss)</label>
+            <input class="bp5-input bp5-fill" id="track-duration-input" type="text" placeholder="e.g. 4:03" />
+          </div>
+          <div class="bp5-form-group" style="flex: 1;">
+            <label class="bp5-label" for="track-spotify-input">Spotify ID (Optional)</label>
+            <input class="bp5-input bp5-fill" id="track-spotify-input" type="text" placeholder="e.g. 6RUKvImX4v8iY2vFhL9M3k" />
+          </div>
+        </div>
+      </div>
+      <div class="bp5-dialog-footer">
+        <div class="bp5-dialog-footer-actions">
+          <button class="bp5-button bp5-minimal" data-gb-click="91">Cancel</button>
+          <button class="bp5-button bp5-intent-primary" data-gb-click="92">Add Song</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Now Playing bar (server-driven; browser tab is a best-effort mirror) -->
+  <div class="now-playing-bar" id="now-playing-bar" style="display: none;">
+    <div class="np-now">
+      <img class="np-cover" id="np-cover" alt="" data-gb-error="93">
+      <div class="np-meta">
+        <div class="np-title" id="np-title">—</div>
+        <div class="np-artist" id="np-artist">—</div>
+      </div>
+    </div>
+
+    <div class="np-center">
+      <div class="np-seek-row">
+        <span class="np-time" id="np-time">0:00</span>
+        <input type="range" id="np-seek" min="0" max="1000" value="0" aria-label="Seek"
+          data-gb-pointerdown="94" data-gb-input="95"
+          data-gb-pointerup="96" data-gb-change="97" title="Seek">
+        <span class="np-time" id="np-dur">0:00</span>
+      </div>
+    </div>
+
+    <div class="np-side">
+      <div class="np-vol">
+        <span class="np-vol-ic" title="Volume">🔊</span>
+        <input type="range" id="np-volume" class="vol" min="0" max="100" value="80" aria-label="Volume"
+          data-gb-input="98" data-gb-change="99" title="Volume">
+      </div>
+      <div class="np-controls">
+        <button class="np-btn" data-gb-click="100" title="Previous">⏮</button>
+        <button class="np-btn np-btn-primary" id="np-toggle" data-gb-click="101" title="Play/Pause">▶</button>
+        <button class="np-btn" data-gb-click="102" title="Next">⏭</button>
+        <button class="np-btn np-btn-stop" data-gb-click="103" title="Stop">⏹</button>
+      </div>
+    </div>
+  </div>

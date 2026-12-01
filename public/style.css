@@ -1,4 +1,4 @@
-html, body {
+.app-surface {
   height: 100%;
   margin: 0;
   padding: 0;
@@ -9,8 +9,8 @@ html, body {
 .app-layout {
   display: flex;
   flex-direction: column;
-  height: 100vh;
-  width: 100vw;
+  height: 100%;
+  width: 100%;
   overflow: hidden;
 }
 
@@ -940,14 +940,14 @@ html, body {
    MOBILE / RESPONSIVE
    Breakpoint: < 768px (phones & small devices)
    ============================================================ */
-@media (max-width: 767px) {
-  body {
+@container groovebox (max-width: 767px) {
+  .app-surface {
     -webkit-tap-highlight-color: transparent;
   }
 
   .app-layout {
-    height: 100vh;
-    height: 100dvh; /* accounts for mobile browser chrome */
+    height: 100%;
+    height: 100%; /* accounts for mobile browser chrome */
   }
 
   /* ---- Navbar: brand row + action/search row ---- */
@@ -999,7 +999,7 @@ html, body {
   .sidebar-backdrop:not(.hidden) {
     display: block;
   }
-  body.sidebar-locked {
+  .app-surface.sidebar-locked {
     overflow: hidden;
   }
 
@@ -1090,7 +1090,7 @@ html, body {
   /* ---- Settings dropdown safe margin on small screens ---- */
   .settings-dropdown-menu {
     right: 4px;
-    width: min(220px, calc(100vw - 24px));
+    width: min(220px, calc(100% - 24px));
   }
 
   /* ---- Track rows: keep action buttons reachable ---- */
@@ -1214,7 +1214,7 @@ html, body {
    entirely (accessibility); this only prevents the spurious focus
    zoom.
    ============================================================ */
-@media (max-width: 767px) {
+@container groovebox (max-width: 767px) {
   input[type="text"],
   input[type="search"],
   input[type="email"],
@@ -1304,7 +1304,7 @@ html, body {
 .np-btn-stop:hover { opacity: 1; color: #ff6b6b; }
 
 /* room for the fixed bar (only while it's actually shown) */
-body.np-active .main-panel { padding-bottom: 84px; }
+.app-surface.np-active .main-panel { padding-bottom: 84px; }
 
 /* keep the last row of any inner scroller clear of the fixed now-playing bar */
 .scrollable-flow, #grid-container, .grid-container,
@@ -1363,7 +1363,7 @@ body.np-active .main-panel { padding-bottom: 84px; }
 .custom-dialog .bp5-dialog-body { min-height: 0; overflow-y: auto; }
 .now-playing-bar { z-index: 100; }
 
-@media (max-width: 767px) {
+@container groovebox (max-width: 767px) {
   .navbar-custom .bp5-navbar-group { height: auto; }
   .search-container > button { flex-shrink: 0; white-space: nowrap; }
   .search-container .bp5-input-group input, .full-width-filter input, input[type=number] { font-size: 16px !important; }
@@ -1434,7 +1434,7 @@ body.np-active .main-panel { padding-bottom: 84px; }
   .now-playing-bar #np-volume.vol { flex: 1; width: 0; }
   .now-playing-bar #np-seek { width: 0; min-width: 0; min-height: 24px; }
   .now-playing-bar input[type=range]::-webkit-slider-thumb { opacity: 1; }
-  body.np-active .main-panel { padding-bottom: calc(var(--np-height, 150px) + 14px); }
+  .app-surface.np-active .main-panel { padding-bottom: calc(var(--np-height, 150px) + 14px); }
 
   .search-container { flex-wrap: wrap; }
   .search-container .bp5-input-group { flex-basis: 0; }
@@ -1467,7 +1467,7 @@ body.np-active .main-panel { padding-bottom: 84px; }
 .tracklist-group td { background: #26313d !important; padding: 14px 10px !important; }
 .tracklist-group-title { overflow-wrap: anywhere; }
 .track-duration-inline { display: none; }
-@media (max-width: 700px) {
+@container groovebox (max-width: 700px) {
   .track-duration-inline { display: inline; }
   .track-table .tracklist-group { display: block; }
   .track-table .tracklist-group td { display: block; width: 100% !important; box-sizing: border-box; grid-column: 1 / -1; }
@@ -1475,3 +1475,5 @@ body.np-active .main-panel { padding-bottom: 84px; }
   .owned-tracklists .track-table tbody td:first-child:not([colspan]) { white-space: nowrap; padding-left: 4px; padding-right: 4px; }
   .owned-tracklist > summary, .other-recordings > summary { min-height: 44px; }
 }
+
+:host{height:100%;container:groovebox / inline-size} .app-surface{height:100%;overflow:hidden;color:#f6f7f9} .app-layout{height:100%;width:100%}

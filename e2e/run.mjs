@@ -194,17 +194,17 @@ test('no reserved playback-bar padding when idle (regression)', async ({ page, u
   await page.goto(`${url}/albums`, { waitUntil: 'networkidle' });
   await page.waitForSelector('.grid-card', { timeout: 15000 });
   const pad = await page.evaluate(() => {
-    const mp = document.querySelector('.main-panel');
+    const mp = document.querySelector('#app-root').shadowRoot.querySelector('.main-panel');
     const cs = getComputedStyle(mp);
-    return { bottom: cs.paddingBottom, barDisplay: getComputedStyle(document.getElementById('now-playing-bar')).display, npActive: document.body.classList.contains('np-active') };
+    return { bottom: cs.paddingBottom, barDisplay: getComputedStyle(document.querySelector('#app-root').shadowRoot.getElementById('now-playing-bar')).display, npActive: document.querySelector('#app-root').shadowRoot.querySelector('.app-surface').classList.contains('np-active') };
   });
   assert(!pad.npActive, 'np-active class set while idle');
   assert(pad.barDisplay === 'none', `now-playing-bar visible while idle: ${pad.barDisplay}`);
   assert(pad.bottom !== '84px', `BROKEN: 84px bottom padding reserved while idle (got ${pad.bottom})`);
   // and the bar-companion rule still exists when playback IS active
   const activePad = await page.evaluate(() => {
-    document.body.classList.add('np-active');
-    return getComputedStyle(document.querySelector('.main-panel')).paddingBottom;
+    document.querySelector('#app-root').shadowRoot.querySelector('.app-surface').classList.add('np-active');
+    return getComputedStyle(document.querySelector('#app-root').shadowRoot.querySelector('.main-panel')).paddingBottom;
   });
   assert(activePad === '84px', `np-active padding ${activePad}, expected 84px`);
 });
@@ -261,7 +261,7 @@ test('one-click tempo presets preserve search/vinyl and restore on reload/back',
   assert(!await page.locator('#tempo-custom').isVisible(), 'custom form visible by default');
   await page.locator('#bpm-vinyl').check();
   await page.locator('[data-tempo="120"]').click();
-  await page.waitForFunction(() => document.querySelectorAll('.grid-card').length === 1);
+  await page.waitForFunction(() => document.querySelector('#app-root').shadowRoot.querySelectorAll('.grid-card').length === 1);
   assert((await page.locator('.bpm-match').innerText()).includes('Matching club mix'), 'actual matching title missing');
   assert((await page.locator('.bpm-match').innerText()).includes('121.4 BPM'), 'matching BPM missing');
   assert(!(await page.locator('#grid-container').innerText()).includes('Unknown mix'), 'unknown matched range');
@@ -283,7 +283,7 @@ test('one-click tempo presets preserve search/vinyl and restore on reload/back',
   await page.waitForSelector('.bpm-match');
   assert(await page.locator('[data-tempo="120"]').getAttribute('aria-pressed') === 'true', 'filter switch lost preset');
   await page.locator('[data-tempo="all"]').click();
-  await page.waitForFunction(() => document.querySelectorAll('.grid-card').length === 3);
+  await page.waitForFunction(() => document.querySelector('#app-root').shadowRoot.querySelectorAll('.grid-card').length === 3);
   const params = new URL(page.url()).searchParams;
   assert(!params.has('bpm_min') && !params.has('bpm_max'), 'All tempos retained bounds');
   assert(params.get('vinyl') === '1' && params.get('q') === '__BPM_TEST__', 'All tempos reset unrelated filters');
@@ -322,7 +322,7 @@ test('custom tempo reveal, validation, exact inclusive bounds and bookmarks', as
   // Draft inputs must not leak into the independent vinyl control or search.
   await page.locator('#bpm_min').fill('130');
   await page.locator('#bpm-vinyl').uncheck();
-  await page.waitForFunction(() => document.querySelectorAll('.grid-card').length === 2);
+  await page.waitForFunction(() => document.querySelector('#app-root').shadowRoot.querySelectorAll('.grid-card').length === 2);
   assert(new URL(page.url()).searchParams.get('bpm_min') === '121.4', 'vinyl applied unsubmitted draft');
   await page.locator('[data-tempo="all"]').click();
   assert(!await page.locator('#tempo-custom').isVisible(), 'preset did not close Custom');
@@ -335,7 +335,7 @@ test('tempo bands include exact float boundaries once and ignore stale requests'
   await page.goto(`${url}/albums?filter=collection&q=__BPM_EDGE__`, {waitUntil:'networkidle'});
   for (const [key, indices] of [['slow',[0,1]],['100',[2,3]],['110',[4,5]],['120',[6,7]],['130',[8,9]],['fast',[10,11]]]) {
     await page.locator(`[data-tempo="${key}"]`).click();
-    await page.waitForFunction(expected => [...document.querySelectorAll('.bpm-match strong')].map(e => e.textContent.trim()).join('|') === expected, indices.map(i => 'Edge '+i).join('|'));
+    await page.waitForFunction(expected => [...document.querySelector('#app-root').shadowRoot.querySelectorAll('.bpm-match strong')].map(e => e.textContent.trim()).join('|') === expected, indices.map(i => 'Edge '+i).join('|'));
     assert(await page.locator('.bpm-match').count() === 2, 'overlap/unknown included in '+key);
   }
   // Existing API max=109.99 remains inclusive and is not silently widened.
@@ -357,7 +357,7 @@ test('tempo bands include exact float boundaries once and ignore stale requests'
   await page.locator('[data-tempo="100"]').click();
   await started;
   await page.locator('[data-tempo="120"]').click();
-  await page.waitForFunction(() => document.querySelector('.bpm-match strong')?.textContent.trim() === 'Edge 6');
+  await page.waitForFunction(() => document.querySelector('#app-root').shadowRoot.querySelector('.bpm-match strong')?.textContent.trim() === 'Edge 6');
   const stale = page.waitForResponse(r => new URL(r.url()).searchParams.get('bpm_min') === '100');
   release();
   await stale;
@@ -400,7 +400,7 @@ test('DJ records picker: pick tracks from collection records + sort playlist by 
   // Close, then use the BPM sort on the playlist directly.
   await page.locator('#add-songs-modal .bp5-icon-cross').first().click();
   await page.locator('button:has-text("Sort by BPM")').first().click();
-  await page.waitForFunction(() => document.querySelectorAll('#tracklist-body tr').length >= 3);
+  await page.waitForFunction(() => document.querySelector('#app-root').shadowRoot.querySelectorAll('#tracklist-body tr').length >= 3);
   await page.waitForTimeout(400);
   const rows = await page.locator('#tracklist-body tr').allInnerTexts();
   // Unknown should be moved to the end; the two known are now ascending.
@@ -422,16 +422,16 @@ test('manual BPM correction persists, unknown locks and Auto resets', async ({pa
   await button.waitFor();
   page.once('dialog', d => d.accept('124.5'));
   await button.click();
-  await page.waitForFunction(() => document.querySelector('[data-track-bpm="bpm-hit"]')?.textContent.includes('124.5'));
+  await page.waitForFunction(() => document.querySelector('#app-root').shadowRoot.querySelector('[data-track-bpm="bpm-hit"]')?.textContent.includes('124.5'));
   await page.reload({waitUntil:'networkidle'});
   assert((await button.getAttribute('title')).includes('Manual override'), 'source missing after reload');
   page.once('dialog', d => d.accept(''));
   await button.click();
-  await page.waitForFunction(() => document.querySelector('[data-track-bpm="bpm-hit"]')?.textContent.includes('unknown'));
+  await page.waitForFunction(() => document.querySelector('#app-root').shadowRoot.querySelector('[data-track-bpm="bpm-hit"]')?.textContent.includes('unknown'));
   let track = (await (await fetch(`${url}/api/albums/bpm-match`)).json()).tracks.find(t => t.id === 'bpm-hit');
   assert(track.bpm === null && track.bpm_source === 'manual', 'unknown manual lock missing');
   await page.getByRole('button', {name:'Auto', exact:true}).click();
-  await page.waitForFunction(() => !document.querySelector('[data-track-bpm="bpm-hit"]')?.title.includes('Manual override'));
+  await page.waitForFunction(() => !document.querySelector('#app-root').shadowRoot.querySelector('[data-track-bpm="bpm-hit"]')?.title.includes('Manual override'));
   track = (await (await fetch(`${url}/api/albums/bpm-match`)).json()).tracks.find(t => t.id === 'bpm-hit');
   assert(track.bpm === null && track.bpm_source === '', 'auto reset failed');
 });

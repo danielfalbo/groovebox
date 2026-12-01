@@ -353,3 +353,12 @@ Two-way playlist sync between Groovebox and Tidal, using a safe 3-way merge per 
   playlist by BPM` (builds a temp playlist, switches to records, asserts the
   opened fixture record is BPM-ascending with unknown last, sorts the playlist
   and asserts Slow < Fast < unknown). Cache-buster is v12.
+
+
+## Native workspace app (2026-12-01)
+
+- `public/workspace.js` exports the reusable async `mount(host,{signal,onContext})`
+  contract; standalone pages bootstrap the same ShadowRoot UI. No iframe/globals.
+- Read `docs/WORKSPACE.md` for file layout, lifecycle, navigation and test commands.
+- Static files are read from disk; this refactor needs no service restart.
+- Keep selectors scoped to the mount; cancel requests/listeners/timers on destroy.

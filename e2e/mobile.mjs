@@ -17,14 +17,14 @@ async function bounds(page, selector, {target = false} = {}) {
     assert(b.width >= 43 && b.height >= 43, `small touch target: ${JSON.stringify(b)}`);
     assert(await el.evaluate(e => {
       const b = e.getBoundingClientRect();
-      return e.contains(document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2));
+      return e.contains(e.getRootNode().elementFromPoint(b.x + b.width / 2, b.y + b.height / 2));
     }), 'control covered at its tap point');
   }
   return el;
 }
 async function tap(page, selector) { const el = await bounds(page, selector, {target:true}); await el.tap(); }
 async function layout(page) {
-  const bad = await page.evaluate(() => [...document.querySelectorAll('.main-panel, #grid-container, #local-container, .album-section, .album-header-card, .custom-dialog')]
+  const bad = await page.evaluate(() => [...document.querySelector('#app-root').shadowRoot.querySelectorAll('.main-panel, #grid-container, #local-container, .album-section, .album-header-card, .custom-dialog')]
     .filter(e => e.getBoundingClientRect().width && getComputedStyle(e).visibility !== 'hidden')
     .filter(e => e.scrollWidth > e.clientWidth + 2)
     .map(e => `${e.id || e.className}: ${e.clientWidth}/${e.scrollWidth}`));
@@ -34,12 +34,12 @@ async function layout(page) {
 async function shot(page, name) { await page.screenshot({path:join(artifacts, name + '.png')}); }
 async function openSidebar(page) {
   await tap(page, '#sidebar-toggle-btn');
-  await page.waitForFunction(() => Math.abs(document.querySelector('#sidebar-panel').getBoundingClientRect().left) < 1);
+  await page.waitForFunction(() => Math.abs(document.querySelector('#app-root').shadowRoot.querySelector('#sidebar-panel').getBoundingClientRect().left) < 1);
 }
 async function nav(page, selector) {
   await openSidebar(page);
   await tap(page, selector);
-  await page.waitForFunction(() => document.querySelector('#sidebar-panel').classList.contains('collapsed'));
+  await page.waitForFunction(() => document.querySelector('#app-root').shadowRoot.querySelector('#sidebar-panel').classList.contains('collapsed'));
 }
 async function closeDialog(page, id) { await tap(page, `#${id} [aria-label="Close dialog"]`); }
 async function trackRows(page) { await page.locator('#tracklist-body .track-title-text').first().waitFor(); }
@@ -50,7 +50,7 @@ async function collection(page, url, prefix) {
   await layout(page);
   await page.evaluate(() => document.fonts.ready);
   assert(await page.evaluate(() => [...document.fonts].some(f => f.family.includes('blueprint-icons-16') && f.status === 'loaded')), 'navigation icon font did not load locally');
-  assert(await page.evaluate(() => [...document.querySelectorAll('link[rel=stylesheet]')].every(e => new URL(e.href).origin === location.origin)), 'layout still depends on an external stylesheet');
+  assert(await page.evaluate(() => [...document.querySelector('#app-root').shadowRoot.querySelectorAll('link[rel=stylesheet]')].every(e => new URL(e.href).origin === location.origin)), 'layout still depends on an external stylesheet');
   assert(!await page.locator('#tempo-custom').isVisible(), 'custom form visible initially');
   for (const chip of await page.locator('[data-tempo]').all()) await bounds(page, chip, {target:true});
   await shot(page, prefix + '-collection');
@@ -74,7 +74,7 @@ async function collection(page, url, prefix) {
   await page.locator('#bpm_min').fill('120');
   await page.locator('#bpm_max').fill('125');
   await tap(page, '#tempo-custom button[type=submit]');
-  await page.waitForFunction(() => document.querySelector('[data-tempo="custom"]').getAttribute('aria-pressed') === 'true');
+  await page.waitForFunction(() => document.querySelector('#app-root').shadowRoot.querySelector('[data-tempo="custom"]').getAttribute('aria-pressed') === 'true');
   await layout(page);
   await shot(page, prefix + '-custom');
   await page.reload();
@@ -100,7 +100,7 @@ async function collection(page, url, prefix) {
     }
     await cdp.send('Input.dispatchTouchEvent', {type:'touchEnd',touchPoints:[]});
     await cdp.detach();
-    await page.waitForFunction(() => document.querySelector('[aria-label="Discogs pressings"]').scrollLeft > 20);
+    await page.waitForFunction(() => document.querySelector('#app-root').shadowRoot.querySelector('[aria-label="Discogs pressings"]').scrollLeft > 20);
   }
   const link = region.locator('a').first();
   // Browser scrolls the overflow region to the final column, then a real tap
@@ -122,7 +122,7 @@ async function collection(page, url, prefix) {
   page.once('dialog', d => d.accept('121.4'));
   await bpm.tap(); // Snapshot only; same value keeps desktop fixture stable.
   await refreshed;
-  await page.waitForFunction(() => document.querySelector('[data-track-bpm="bpm-hit"]')?.title.includes('Manual override'));
+  await page.waitForFunction(() => document.querySelector('#app-root').shadowRoot.querySelector('[data-track-bpm="bpm-hit"]')?.title.includes('Manual override'));
   await tap(page, '#album-detail-container .back-btn');
   await page.locator('.bpm-match').waitFor();
   assert(await page.locator('[data-tempo="120"]').getAttribute('aria-pressed') === 'true', 'Back lost preset');
@@ -137,7 +137,7 @@ async function collection(page, url, prefix) {
   await page.locator('.bpm-match').waitFor();
   assert(await page.locator('[data-tempo="120"]').getAttribute('aria-pressed') === 'true', 'filter switching lost preset');
   await tap(page, '[data-tempo="all"]');
-  await page.waitForFunction(() => document.querySelectorAll('#grid-container .grid-card').length === 3);
+  await page.waitForFunction(() => document.querySelector('#app-root').shadowRoot.querySelectorAll('#grid-container .grid-card').length === 3);
   assert(await page.locator('#bpm-vinyl').isChecked(), 'All tempos lost vinyl');
   assert(new URL(page.url()).searchParams.get('q') === '__BPM_TEST__', 'All tempos lost search');
   assert((await page.locator('#grid-container').innerText()).includes('Unknown only'), 'All tempos lost unknown record');
@@ -217,21 +217,21 @@ async function dialogsAndPlaylist(page, url, prefix) {
   await shot(page, prefix + '-playlist');
   let busy = true;
   await page.route('**/api/sync/status', r => r.fulfill({json:busy ? {is_syncing:true, message:'Syncing collection and checking a long playlist title for changes'} : {is_syncing:false}}));
-  await page.evaluate(() => checkSyncStatus());
+  await page.locator('#sync-banner-wrap').waitFor({state:'visible'});
   await bounds(page, '.navbar-custom');
   await bounds(page, '#settings-gear-btn', {target:true});
   await shot(page, prefix + '-sync-banner');
   busy = false;
-  await page.evaluate(() => checkSyncStatus());
+  await page.locator('#sync-banner-wrap').waitFor({state:'hidden'});
   await page.unroute('**/api/sync/status');
-  await tap(page, 'button[onclick="openAddSongsToPlaylistModal()"]');
+  await tap(page, page.locator('button').filter({hasText:/^Add Songs$/}));
   await page.locator('#add-songs-search-input').fill('Matching club mix');
   await page.locator('.add-song-row').first().waitFor();
   await layout(page);
   await bounds(page, '.add-song-btn', {target:true});
   await shot(page, prefix + '-playlist-search');
   await closeDialog(page, 'add-songs-modal');
-  await tap(page, '.playlist-header-actions button[onclick^="openEditPlaylistModal"]');
+  await tap(page, page.locator('.playlist-header-actions .bp5-icon-edit'));
   await layout(page);
   await closeDialog(page, 'playlist-modal');
   await page.locator('#search-input').fill('Matching club mix');
@@ -246,7 +246,7 @@ async function dialogsAndPlaylist(page, url, prefix) {
   await bounds(page, '#local-sync-btn', {target:true}); // No sync mutations.
   await shot(page, prefix + '-settings');
   await tap(page, '#settings-gear-btn');
-  await tap(page, 'button[onclick="openAddTrackModal()"]');
+  await tap(page, page.locator('.navbar-custom button').filter({hasText:/^Add Song$/}));
   await layout(page);
   await shot(page, prefix + '-add-song');
   await page.setViewportSize({width:page.viewportSize().width,height:500});
@@ -257,7 +257,7 @@ async function dialogsAndPlaylist(page, url, prefix) {
   await closeDialog(page, 'add-track-modal');
   await page.setViewportSize({width:page.viewportSize().width,height:844});
   await openSidebar(page);
-  await tap(page, 'button[onclick="openCreatePlaylistModal()"]');
+  await tap(page, page.locator('button[title="Create New Playlist"]'));
   await bounds(page, '#playlist-name-input', {target:true});
   await shot(page, prefix + '-create-playlist');
   const name = `Mobile journey ${prefix}`;
@@ -267,24 +267,24 @@ async function dialogsAndPlaylist(page, url, prefix) {
   // Creation navigates after refreshing the sidebar; await that completion
   // before issuing another gesture.
   await page.locator('#playlist-view-header').getByText(name,{exact:true}).waitFor();
-  await tap(page, 'button[onclick="openAddSongsToPlaylistModal()"]');
+  await tap(page, page.locator('button').filter({hasText:/^Add Songs$/}));
   await page.locator('#add-songs-search-input').fill('Matching club mix');
   await page.locator('.add-song-btn').first().waitFor();
   await tap(page, '.add-song-btn');
-  await page.waitForFunction(() => document.querySelector('.add-song-btn')?.disabled);
+  await page.waitForFunction(() => document.querySelector('#app-root').shadowRoot.querySelector('.add-song-btn')?.disabled);
   await closeDialog(page, 'add-songs-modal');
   await trackRows(page);
   await tap(page, '#tracklist-body [title="Remove from Playlist"]');
   await page.getByText('No tracks found',{exact:true}).waitFor();
   page.once('dialog', d => d.accept());
-  await tap(page, '.playlist-header-actions button[onclick^="deletePlaylistConfirm"]');
+  await tap(page, page.locator('.playlist-header-actions .bp5-icon-trash'));
   await page.waitForURL(/\/songs$/);
   assert(await page.locator('#search-input').inputValue() === '', 'stale search query on songs navigation');
 }
 
 async function player(page, prefix) {
   await page.route('**/api/playback/state', r => r.fulfill({json:{status:'paused', current:{title:'Paused layout preview', artist:'No audio',duration_ms:180000},position_ms:40000,volume:69}}));
-  await page.evaluate(() => npRefresh());
+  await page.locator('#now-playing-bar').waitFor({state:'visible'});
   await bounds(page, '#now-playing-bar');
   for (const selector of ['#np-toggle', '.np-btn-stop', '#np-volume', '#np-seek']) await bounds(page,selector,{target:true});
   const boxes = await page.locator('#np-toggle, #np-volume, #np-seek, .np-now').evaluateAll(els => els.map(e => {const b=e.getBoundingClientRect();return {x:b.x,y:b.y,r:b.right,b:b.bottom};}));
@@ -292,7 +292,7 @@ async function player(page, prefix) {
     const a=boxes[i], b=boxes[j]; assert(a.r<=b.x||b.r<=a.x||a.b<=b.y||b.b<=a.y,'playback controls overlap');
   }
   await shot(page, prefix + '-player');
-  await tap(page, 'button[onclick="openAddTrackModal()"]');
+  await tap(page, page.locator('.navbar-custom button').filter({hasText:/^Add Song$/}));
   await bounds(page, '#add-track-modal .bp5-dialog-footer button:last-child', {target:true});
   await closeDialog(page, 'add-track-modal');
 }
